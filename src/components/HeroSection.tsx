@@ -1,6 +1,8 @@
 import React from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { Sparkles } from 'lucide-react';
+import InIcon from '../assets/icons/In';
+import DbIcon from '../assets/icons/Db';
 
 // -- Types --
 interface HeroSectionProps {
@@ -49,6 +51,59 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
         },
     };
 
+    const cardVariants = {
+        initial: {
+            opacity: 0,
+            y: 15,
+            scale: 0.95,
+            rotate: -2
+        },
+        hover: {
+            opacity: 1,
+            y: -40,
+            scale: 1,
+            rotate: -3, // Maintains tilt
+            transition: { type: "spring" as const, stiffness: 120, damping: 14, mass: 0.8 }
+        },
+        exit: {
+            opacity: 0, scale: 0.95, y: 5,
+            transition: { duration: 0.15 }
+        }
+    };
+
+    const badgeVariants = {
+        initial: {
+            opacity: 0,
+            y: 20,
+            scale: 0.8,
+            rotate: 5
+        },
+        hover: {
+            opacity: 1,
+            y: -25, // Moves independent of card
+            x: 20,  // Offset to right 
+            scale: 1,
+            rotate: 12, // More dramatic tilt
+            transition: { type: "spring" as const, stiffness: 140, damping: 12, delay: 0.05 }
+        },
+        exit: {
+            opacity: 0, scale: 0.8, y: 10,
+            transition: { duration: 0.15 }
+        }
+    };
+
+    const buttonVariants = {
+        initial: {
+            backgroundColor: "var(--canvas-subtle)",
+            color: "var(--text-primary)"
+        },
+        hover: {
+            backgroundColor: "var(--text-primary)",
+            color: "var(--canvas-default)",
+            transition: { duration: 0.2 }
+        }
+    };
+
     return (
         <motion.section
             className="max-w-[740px] mx-auto px-5 pt-32 pb-20 bg-canvas-default text-text-primary"
@@ -67,18 +122,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
 
                 {/* Identity Block */}
                 <motion.div variants={itemVariants} className="flex flex-col">
-                    {/* Typography Refinements:
-                        - Enforce 'font-normal' to reset browser bolding
-                        - 'antialiased' for crisp editorial rendering
-                        - 'text-2xl' (24px) matches inspection data
-                    */}
-                    <h1 className="font-serif text-2xl text-text-primary leading-tight font-normal antialiased">
+                    <h1 className="text-2xl text-text-primary leading-8 font-normal antialiased">
                         {identityName}{' '}
-                        {/* Italic Contrast:
-                            - 'font-light' creates visual hierarchy against roman text
-                            - 'antialiased' inherited but good to be explicit layout-wise
-                        */}
-                        <span className="italic font-serif text-text-primary inline font-light">
+                        <span className="italic font-serif text-text-secondary inline font-normal">
                             {identityValueProp}
                         </span>
                     </h1>
@@ -86,32 +132,60 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
 
                 {/* Bio Block */}
                 <motion.div variants={itemVariants} className="flex flex-col gap-6">
-                    <p className="font-sans text-base text-text-secondary leading-relaxed">
+                    <p className="text-base">
                         {bioContext}
                     </p>
-                    <p className="font-sans text-base text-text-secondary leading-relaxed">
+                    <p className="text-base">
                         {bioPhilosophy}
                     </p>
                 </motion.div>
             </div>
 
             {/* ACTION FLOW (Active) */}
-            {/* Increased top margin to mt-16 (space-stack-xl) for better rhythm -> Reverted to mt-6 (24px) per user request */}
             <motion.div variants={itemVariants} className="mt-6 py-4">
                 <div className="flex flex-row gap-4 items-center">
                     {utilityActions.map((label) => (
-                        <motion.button
+                        <motion.div
                             key={label}
-                            className="font-sans text-sm text-text-primary bg-canvas-subtle px-4 py-2 rounded-pill cursor-pointer relative"
-                            whileHover={shouldReduceMotion ? {} : {
-                                filter: "brightness(0.95)",
-                                scale: 1.0
-                            }}
-                            whileTap={shouldReduceMotion ? {} : { scale: 0.98 }}
-                            transition={{ duration: 0.2 }}
+                            className="relative"
+                            initial="initial"
+                            whileHover="hover"
+                            animate="initial"
                         >
-                            {label}
-                        </motion.button>
+                            {/* FLOATING COMPOSITION */}
+                            <div className="absolute left-1/2 bottom-full mb-6 w-0 h-0 flex items-center justify-center z-10 pointer-events-none">
+                                {/* 1. Main Content Card (Placeholder) */}
+                                <motion.div
+                                    variants={cardVariants}
+                                    className="absolute w-40 h-24 bg-white border border-border-subtle rounded-lg shadow-lg overflow-hidden flex flex-col p-2"
+                                    style={{
+                                        x: "-55%", // Shift left to center visually with badge
+                                        transformOrigin: "bottom center"
+                                    }}
+                                >
+                                    <div className="w-full h-2/3 bg-canvas-subtle rounded-sm mb-2" />
+                                    <div className="w-2/3 h-2 bg-canvas-subtle rounded-full" />
+                                    <div className="w-1/2 h-2 bg-canvas-subtle rounded-full mt-1" />
+                                </motion.div>
+
+                                {/* 2. Floating Icon Badge */}
+                                <motion.div
+                                    variants={badgeVariants}
+                                    className="absolute shadow-xl rounded-lg overflow-hidden"
+                                    style={{ width: 44, height: 44 }}
+                                >
+                                    {label === 'LinkedIn' ? <InIcon width="100%" height="100%" /> : <DbIcon width="100%" height="100%" />}
+                                </motion.div>
+                            </div>
+
+                            <motion.button
+                                variants={buttonVariants}
+                                className="text-[13px] px-4 py-2 rounded-pill relative z-20"
+                                whileTap={shouldReduceMotion ? {} : { scale: 0.98 }}
+                            >
+                                {label}
+                            </motion.button>
+                        </motion.div>
                     ))}
                 </div>
             </motion.div>
