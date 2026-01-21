@@ -60,3 +60,29 @@
     --radius-lg: 0.75rem;
     /* 12px */
 }
+
+@layer base {
+    h1 {
+        font-family: var(--font-serif);
+        letter-spacing: -0.3px;
+    }
+
+    p {
+        font-family: var(--font-sans);
+        color: var(--text-secondary);
+        line-height: 1.625;
+    }
+
+    button {
+        font-family: var(--font-sans);
+        color: var(--text-primary);
+        background-color: var(--canvas-subtle);
+        transition: background-color 0.2s ease, color 0.2s ease;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #000000;
+        color: #ffffff;
+    }
+}
