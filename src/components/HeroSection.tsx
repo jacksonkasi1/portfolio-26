@@ -81,9 +81,30 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
         hover: {
             opacity: 1,
             y: -25, // Moves independent of card
-            x: 20,  // Offset to right 
+            x: 12,  // Offset to right (reduced for closer positioning)
             scale: 1,
             rotate: 12, // More dramatic tilt
+            transition: { type: "spring" as const, stiffness: 140, damping: 12, delay: 0.05 }
+        },
+        exit: {
+            opacity: 0, scale: 0.8, y: 10,
+            transition: { duration: 0.15 }
+        }
+    };
+
+    const badgeVariantsLeft = {
+        initial: {
+            opacity: 0,
+            y: 20,
+            scale: 0.8,
+            rotate: -5
+        },
+        hover: {
+            opacity: 1,
+            y: -25,
+            x: -12,  // Offset to LEFT for Resume (reduced for closer positioning)
+            scale: 1,
+            rotate: -12, // Mirrored tilt
             transition: { type: "spring" as const, stiffness: 140, damping: 12, delay: 0.05 }
         },
         exit: {
@@ -159,7 +180,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                                     variants={cardVariants}
                                     className="absolute w-40 h-24 bg-white border border-border-subtle rounded-lg shadow-lg overflow-hidden flex flex-col p-2"
                                     style={{
-                                        x: "-55%", // Shift left to center visually with badge
+                                        x: label === 'LinkedIn' ? "-55%" : "55%", // Flip position for Resume
                                         transformOrigin: "bottom center"
                                     }}
                                 >
@@ -170,7 +191,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
 
                                 {/* 2. Floating Icon Badge */}
                                 <motion.div
-                                    variants={badgeVariants}
+                                    variants={label === 'LinkedIn' ? badgeVariants : badgeVariantsLeft}
                                     className="absolute shadow-xl rounded-lg overflow-hidden"
                                     style={{ width: 44, height: 44 }}
                                 >
