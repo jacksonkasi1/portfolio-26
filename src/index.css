@@ -1,1 +1,62 @@
 @import "tailwindcss";
+
+/* Import Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap');
+
+@theme {
+    /* -- Typography -- */
+    --font-serif: "Newsreader", serif;
+    --font-sans: "Geist", "Inter", sans-serif;
+    --font-mono: "Geist Mono", monospace;
+
+    /* -- Colors (Semantic Mapping) -- */
+    --color-canvas-default: var(--canvas-default);
+    --color-canvas-subtle: var(--canvas-subtle);
+
+    --color-text-primary: var(--text-primary);
+    --color-text-secondary: var(--text-secondary);
+
+    --color-border-subtle: var(--border-subtle);
+    --color-action-interactive: var(--action-interactive);
+
+    /* -- Radius -- */
+    --radius-sm: var(--radius-sm);
+    --radius-lg: var(--radius-lg);
+    --radius-pill: 9999px;
+
+    /* -- Spacing (Semantic Stack) -- */
+    /* Mapping semantic stack roles to standard spacing values */
+    --spacing-stack-xs: 0.25rem;
+    /* 4px */
+    --spacing-stack-sm: 0.5rem;
+    /* 8px */
+    --spacing-stack-md: 1rem;
+    /* 16px */
+    --spacing-stack-lg: 2rem;
+    /* 32px */
+    --spacing-stack-xl: 4rem;
+    /* 64px */
+}
+
+/* -- CSS Variables (The Source of Truth) -- */
+:root {
+    /* Canvas */
+    --canvas-default: #ffffff;
+    --canvas-subtle: #f7f7f7;
+
+    /* Text */
+    --text-primary: #111111;
+    --text-secondary: #666666;
+
+    /* Border */
+    --border-subtle: #e5e5e5;
+
+    /* Action */
+    --action-interactive: #000000;
+
+    /* Radius */
+    --radius-sm: 0.25rem;
+    /* 4px */
+    --radius-lg: 0.75rem;
+    /* 12px */
+}
