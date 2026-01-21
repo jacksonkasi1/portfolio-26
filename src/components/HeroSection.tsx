@@ -51,9 +51,6 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
 
     return (
         <motion.section
-            // Layout: max-w-[740px] (custom constraint)
-            // Spacing: pt-32, pb-20 (preserved layout values)
-            // Colors: bg-canvas-default text-text-primary
             className="max-w-[740px] mx-auto px-5 pt-32 pb-20 bg-canvas-default text-text-primary"
             initial="hidden"
             animate="visible"
@@ -64,45 +61,50 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                 {/* Anchor Mark */}
                 {anchorVisible && (
                     <motion.div variants={itemVariants} className="mb-2">
-                        {/* icon color: text-text-primary */}
-                        <Sparkles className="w-6 h-6 text-text-primary" strokeWidth={1.5} />
+                        <Sparkles className="w-6 h-6 text-text-primary" strokeWidth={2.5} />
                     </motion.div>
                 )}
 
                 {/* Identity Block */}
                 <motion.div variants={itemVariants} className="flex flex-col">
-                    {/* Typography: font-serif, Text: text-text-primary */}
-                    <h1 className="font-serif text-3xl text-text-primary leading-tight">
-                        {identityName}
-                        <span className="block italic font-serif text-text-primary">
+                    {/* Typography Refinements:
+                        - Enforce 'font-normal' to reset browser bolding
+                        - 'antialiased' for crisp editorial rendering
+                        - 'text-2xl' (24px) matches inspection data
+                    */}
+                    <h1 className="font-serif text-2xl text-text-primary leading-tight font-normal antialiased">
+                        {identityName}{' '}
+                        {/* Italic Contrast:
+                            - 'font-light' creates visual hierarchy against roman text
+                            - 'antialiased' inherited but good to be explicit layout-wise
+                        */}
+                        <span className="italic font-serif text-text-primary inline font-light">
                             {identityValueProp}
                         </span>
                     </h1>
                 </motion.div>
 
                 {/* Bio Block */}
-                <motion.div variants={itemVariants} className="flex flex-col gap-6 mt-6">
-                    {/* Typography: font-sans, Text: text-text-secondary */}
-                    <p className="font-sans text-base text-text-secondary leading-relaxed max-w-prose">
+                <motion.div variants={itemVariants} className="flex flex-col gap-6">
+                    <p className="font-sans text-base text-text-secondary leading-relaxed">
                         {bioContext}
                     </p>
-                    <p className="font-sans text-base text-text-secondary leading-relaxed max-w-prose">
+                    <p className="font-sans text-base text-text-secondary leading-relaxed">
                         {bioPhilosophy}
                     </p>
                 </motion.div>
             </div>
 
             {/* ACTION FLOW (Active) */}
-            <motion.div variants={itemVariants} className="mt-10">
+            {/* Increased top margin to mt-16 (space-stack-xl) for better rhythm -> Reverted to mt-6 (24px) per user request */}
+            <motion.div variants={itemVariants} className="mt-6 py-4">
                 <div className="flex flex-row gap-4 items-center">
                     {utilityActions.map((label) => (
                         <motion.button
                             key={label}
-                            // Surface: bg-canvas-subtle, Text: text-text-primary
-                            // Radius: radius-pill
                             className="font-sans text-sm text-text-primary bg-canvas-subtle px-4 py-2 rounded-pill cursor-pointer relative"
                             whileHover={shouldReduceMotion ? {} : {
-                                filter: "brightness(0.95)", // Semantic interaction instead of hex
+                                filter: "brightness(0.95)",
                                 scale: 1.0
                             }}
                             whileTap={shouldReduceMotion ? {} : { scale: 0.98 }}
