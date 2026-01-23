@@ -81,7 +81,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
         hover: {
             opacity: 1,
             y: -20,
-            x: 12,  // LinkedIn Badge RIGHT
+            x: 20,  // LinkedIn Badge RIGHT
             scale: 1,
             rotate: 12,
             transition: { type: "spring" as const, stiffness: 220, damping: 10, mass: 0.5, delay: 0.02 }
@@ -101,8 +101,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
         },
         hover: {
             opacity: 1,
-            y: -20,
-            x: -12, // Resume Badge LEFT
+            y: -18,
+            x: -20, // Resume Badge LEFT
             scale: 1,
             rotate: -12,
             transition: { type: "spring" as const, stiffness: 220, damping: 10, mass: 0.5, delay: 0.02 }
@@ -180,7 +180,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                                     variants={cardVariants}
                                     className="absolute w-40 h-24 bg-white border border-border-subtle rounded-lg shadow-lg overflow-hidden flex flex-col p-2"
                                     style={{
-                                        x: label === 'LinkedIn' ? "-55%" : "55%", // LinkedIn Left, Resume Right
+                                        x: label === 'LinkedIn' ? "-35%" : "35%", // LinkedIn Left, Resume Right
                                         transformOrigin: "bottom center"
                                     }}
                                 >
