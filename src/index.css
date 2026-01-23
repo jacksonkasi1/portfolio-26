@@ -15,6 +15,7 @@
 
     --color-text-primary: var(--text-primary);
     --color-text-secondary: var(--text-secondary);
+    --color-text-tertiary: var(--text-tertiary);
 
     --color-border-subtle: var(--border-subtle);
     --color-action-interactive: var(--action-interactive);
@@ -47,6 +48,7 @@
     /* Text */
     --text-primary: #000000;
     --text-secondary: #4d4d4d;
+    --text-tertiary: #999999;
 
     /* Border */
     --border-subtle: #e5e5e5;
