@@ -1,8 +1,11 @@
 import React from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
-import { Sparkles } from 'lucide-react';
+import { Sparkles, ArrowUpRight } from 'lucide-react';
 import InIcon from '../assets/icons/In';
 import DbIcon from '../assets/icons/Db';
+
+// ** import config
+import { LINKS } from '../config/links';
 
 // -- Types --
 interface HeroSectionProps {
@@ -116,12 +119,37 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
     const buttonVariants = {
         initial: {
             backgroundColor: "var(--canvas-subtle)",
-            color: "var(--text-primary)"
+            color: "var(--text-primary)",
+            paddingLeft: "16px",
+            paddingRight: "16px"
         },
         hover: {
             backgroundColor: "var(--text-primary)",
             color: "var(--canvas-default)",
-            transition: { duration: 0.2 }
+            paddingLeft: "16px",
+            paddingRight: "16px",
+            transition: { duration: 0.2, ease: "easeOut" as const }
+        }
+    };
+
+    const arrowVariants = {
+        initial: {
+            opacity: 0.6,
+            width: "auto",
+            x: 0,
+            scale: 1
+        },
+        hover: {
+            opacity: 1,
+            width: "auto",
+            x: 2,
+            scale: 1,
+            transition: {
+                type: "spring" as const,
+                stiffness: 400,
+                damping: 25,
+                mass: 0.5
+            }
         }
     };
 
@@ -201,15 +229,21 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                                 </motion.div>
                             </div>
 
-                            <motion.button
-                                type="button"
+                            <motion.a
+                                href={label === 'LinkedIn' ? LINKS.LINKEDIN : LINKS.RESUME}
+                                target="_blank"
+                                rel="noopener noreferrer"
                                 variants={buttonVariants}
-                                className="text-[13px] px-4 py-2 rounded-pill relative z-20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-text-primary"
+                                layout
+                                className="text-[13px] px-4 py-2 rounded-pill relative z-20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-text-primary inline-flex items-center gap-1.5 overflow-hidden"
                                 whileTap={shouldReduceMotion ? {} : { scale: 0.98 }}
                                 aria-label={label === 'LinkedIn' ? 'Visit LinkedIn profile' : 'Download resume'}
                             >
-                                {label}
-                            </motion.button>
+                                <span className="relative z-10">{label}</span>
+                                <motion.span variants={arrowVariants} className="relative z-10 flex items-center">
+                                    <ArrowUpRight className="w-3.5 h-3.5" strokeWidth={2} />
+                                </motion.span>
+                            </motion.a>
                         </motion.div>
                     ))}
                 </div>
