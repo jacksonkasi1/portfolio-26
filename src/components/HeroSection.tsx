@@ -133,11 +133,11 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
             variants={containerVariants}
         >
             {/* READING FLOW (Passive) */}
-            <div className="flex flex-col gap-6">
+            <article className="flex flex-col gap-6" aria-label="Introduction">
                 {/* Anchor Mark */}
                 {anchorVisible && (
                     <motion.div variants={itemVariants} className="mb-2">
-                        <Sparkles className="w-6 h-6 text-text-primary" strokeWidth={2.5} />
+                        <Sparkles className="w-6 h-6 text-text-primary" strokeWidth={2.5} aria-hidden="true" />
                     </motion.div>
                 )}
 
@@ -160,7 +160,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                         {bioPhilosophy}
                     </p>
                 </motion.div>
-            </div>
+            </article>
 
             {/* ACTION FLOW (Active) */}
             <motion.div variants={itemVariants} className="mt-6 py-4">
@@ -171,6 +171,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                             className="relative"
                             initial="initial"
                             whileHover="hover"
+                            whileFocus="hover"
                             animate="initial"
                         >
                             {/* FLOATING COMPOSITION */}
@@ -194,15 +195,18 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                                     variants={label === 'LinkedIn' ? badgeVariants : badgeVariantsLeft}
                                     className="absolute shadow-xl rounded-lg overflow-hidden"
                                     style={{ width: 44, height: 44 }}
+                                    aria-hidden="true"
                                 >
                                     {label === 'LinkedIn' ? <InIcon width="100%" height="100%" /> : <DbIcon width="100%" height="100%" />}
                                 </motion.div>
                             </div>
 
                             <motion.button
+                                type="button"
                                 variants={buttonVariants}
-                                className="text-[13px] px-4 py-2 rounded-pill relative z-20"
+                                className="text-[13px] px-4 py-2 rounded-pill relative z-20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-text-primary"
                                 whileTap={shouldReduceMotion ? {} : { scale: 0.98 }}
+                                aria-label={label === 'LinkedIn' ? 'Visit LinkedIn profile' : 'Download resume'}
                             >
                                 {label}
                             </motion.button>
