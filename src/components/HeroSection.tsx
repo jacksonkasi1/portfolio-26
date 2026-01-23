@@ -60,14 +60,14 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
         },
         hover: {
             opacity: 1,
-            y: -40,
+            y: -35,
             scale: 1,
-            rotate: -3, // Maintains tilt
-            transition: { type: "spring" as const, stiffness: 120, damping: 14, mass: 0.8 }
+            rotate: -3,
+            transition: { type: "spring" as const, stiffness: 180, damping: 12, mass: 0.6 }
         },
         exit: {
             opacity: 0, scale: 0.95, y: 5,
-            transition: { duration: 0.15 }
+            transition: { duration: 0.1 }
         }
     };
 
@@ -80,15 +80,15 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
         },
         hover: {
             opacity: 1,
-            y: -25, // Moves independent of card
-            x: 12,  // Offset to right (reduced for closer positioning)
+            y: -20,
+            x: 12,  // LinkedIn Badge RIGHT
             scale: 1,
-            rotate: 12, // More dramatic tilt
-            transition: { type: "spring" as const, stiffness: 140, damping: 12, delay: 0.05 }
+            rotate: 12,
+            transition: { type: "spring" as const, stiffness: 220, damping: 10, mass: 0.5, delay: 0.02 }
         },
         exit: {
             opacity: 0, scale: 0.8, y: 10,
-            transition: { duration: 0.15 }
+            transition: { duration: 0.1 }
         }
     };
 
@@ -101,11 +101,11 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
         },
         hover: {
             opacity: 1,
-            y: -25,
-            x: -12,  // Offset to LEFT for Resume (reduced for closer positioning)
+            y: -20,
+            x: -12, // Resume Badge LEFT
             scale: 1,
-            rotate: -12, // Mirrored tilt
-            transition: { type: "spring" as const, stiffness: 140, damping: 12, delay: 0.05 }
+            rotate: -12,
+            transition: { type: "spring" as const, stiffness: 220, damping: 10, mass: 0.5, delay: 0.02 }
         },
         exit: {
             opacity: 0, scale: 0.8, y: 10,
@@ -180,7 +180,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                                     variants={cardVariants}
                                     className="absolute w-40 h-24 bg-white border border-border-subtle rounded-lg shadow-lg overflow-hidden flex flex-col p-2"
                                     style={{
-                                        x: label === 'LinkedIn' ? "-55%" : "55%", // Flip position for Resume
+                                        x: label === 'LinkedIn' ? "-55%" : "55%", // LinkedIn Left, Resume Right
                                         transformOrigin: "bottom center"
                                     }}
                                 >
