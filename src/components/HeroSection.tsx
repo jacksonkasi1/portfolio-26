@@ -173,7 +173,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                 <motion.div variants={itemVariants} className="flex flex-col">
                     <h1 className="text-2xl text-text-primary leading-8 font-normal antialiased tracking-tight">
                         {identityName}{' '}
-                        <span className="italic font-serif text-text-secondary inline font-normal">
+                        <span className="text-text-secondary inline font-normal">
                             {identityValueProp}
                         </span>
                     </h1>
