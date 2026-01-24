@@ -1,5 +1,6 @@
 import { HeroSection } from './components/HeroSection';
 import { CaseStudyList, type CaseStudy } from './components/CaseStudyList';
+import { AboutSection } from './components/AboutSection';
 
 const SAMPLE_CASES: CaseStudy[] = [
   {
@@ -25,6 +26,8 @@ const SAMPLE_CASES: CaseStudy[] = [
   }
 ];
 
+import { Footer } from './components/Footer';
+
 function App() {
   return (
     <div className="min-h-screen bg-white">
@@ -37,6 +40,8 @@ function App() {
         utilityActions={['LinkedIn', 'Resume']}
       />
       <CaseStudyList cases={SAMPLE_CASES} />
+      <AboutSection />
+      <Footer />
     </div>
   )
 }
