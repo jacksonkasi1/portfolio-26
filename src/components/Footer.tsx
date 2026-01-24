@@ -41,6 +41,10 @@ export const Footer: React.FC = () => {
             viewport={{ once: true, margin: "-10%" }}
             variants={containerVariants}
         >
+            <motion.h2 variants={itemVariants} className="font-serif text-2xl text-text-primary mb-8 tracking-tight">
+                Connect
+            </motion.h2>
+
             <div className="flex flex-col gap-4 items-start">
                 <motion.a
                     variants={itemVariants}
