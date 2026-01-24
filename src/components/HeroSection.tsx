@@ -155,7 +155,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
 
     return (
         <motion.section
-            className="max-w-[740px] mx-auto px-5 pt-32 pb-20 bg-canvas-default text-text-primary"
+            className="max-w-[740px] mx-auto px-5 pt-32 pb-8 bg-canvas-default text-text-primary"
             initial="hidden"
             animate="visible"
             variants={containerVariants}
@@ -181,10 +181,10 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
 
                 {/* Bio Block */}
                 <motion.div variants={itemVariants} className="flex flex-col gap-6">
-                    <p className="text-base">
+                    <p className="text-base leading-relaxed">
                         {bioContext}
                     </p>
-                    <p className="text-base">
+                    <p className="text-base leading-relaxed">
                         {bioPhilosophy}
                     </p>
                 </motion.div>

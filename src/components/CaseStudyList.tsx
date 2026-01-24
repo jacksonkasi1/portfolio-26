@@ -64,17 +64,17 @@ export const CaseStudyList: React.FC<CaseStudyListProps> = ({ cases }) => {
 
     return (
         <motion.section
-            className="max-w-[740px] mx-auto px-5 py-20 bg-canvas-default"
+            className="max-w-[740px] mx-auto px-5 py-8 bg-canvas-default"
             initial="hidden"
             whileInView="visible" // Animate when scrolled into view
             viewport={{ once: true, margin: "-10%" }}
             variants={containerVariants}
         >
-            <motion.h2 variants={itemVariants} className="font-serif text-2xl text-text-primary mb-12">
+            <motion.h2 variants={itemVariants} className="font-serif text-2xl text-text-primary mb-8">
                 Case Studies
             </motion.h2>
 
-            <div className="flex flex-col gap-12">
+            <div className="flex flex-col gap-16">
                 {cases.map((study) => (
                     <motion.div
                         key={study.id}
@@ -93,7 +93,7 @@ export const CaseStudyList: React.FC<CaseStudyListProps> = ({ cases }) => {
 
                         {/* 3. SUPPORTING SENTENCE */}
                         {study.supporting && (
-                            <p className="text-sm font-sans text-text-secondary max-w-prose">
+                            <p className="text-sm font-sans text-text-secondary max-w-prose leading-relaxed">
                                 {study.supporting}
                             </p>
                         )}
