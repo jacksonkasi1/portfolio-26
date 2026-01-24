@@ -70,7 +70,7 @@ export const CaseStudyList: React.FC<CaseStudyListProps> = ({ cases }) => {
             viewport={{ once: true, margin: "-10%" }}
             variants={containerVariants}
         >
-            <motion.h2 variants={itemVariants} className="font-serif text-2xl text-text-primary mb-8">
+            <motion.h2 variants={itemVariants} className="font-serif text-2xl text-text-primary mb-8 tracking-tight">
                 Case Studies
             </motion.h2>
 
@@ -82,18 +82,18 @@ export const CaseStudyList: React.FC<CaseStudyListProps> = ({ cases }) => {
                         className="flex flex-col gap-2 group cursor-pointer"
                     >
                         {/* 1. DOMAIN / CONTEXT */}
-                        <span className="text-xs font-sans text-text-tertiary uppercase tracking-wider">
+                        <span className="text-xs font-sans text-text-tertiary uppercase tracking-wider font-medium">
                             {study.domain}
                         </span>
 
                         {/* 2. TITLE */}
-                        <h3 className="font-serif text-xl text-text-primary leading-tight group-hover:text-action-interactive transition-colors duration-200">
+                        <h3 className="font-serif text-xl text-text-primary leading-tight group-hover:text-action-interactive transition-colors duration-200 tracking-tight">
                             {study.title}
                         </h3>
 
                         {/* 3. SUPPORTING SENTENCE */}
                         {study.supporting && (
-                            <p className="text-sm font-sans text-text-secondary max-w-prose leading-relaxed">
+                            <p className="text-sm font-sans text-text-secondary max-w-prose leading-relaxed tracking-normal">
                                 {study.supporting}
                             </p>
                         )}

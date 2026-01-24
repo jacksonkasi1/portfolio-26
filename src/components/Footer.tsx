@@ -16,7 +16,7 @@ export const Footer: React.FC = () => {
             <div className="flex flex-col gap-4 items-start">
                 <a
                     href="mailto:email@domain.com"
-                    className="text-sm font-sans text-text-tertiary hover:text-text-primary transition-colors duration-200"
+                    className="text-sm font-sans text-text-tertiary hover:text-text-primary transition-colors duration-200 tracking-normal"
                 >
                     email@domain.com
                 </a>
@@ -24,7 +24,7 @@ export const Footer: React.FC = () => {
                     href="https://github.com/username"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-sm font-sans text-text-tertiary hover:text-text-primary transition-colors duration-200"
+                    className="text-sm font-sans text-text-tertiary hover:text-text-primary transition-colors duration-200 tracking-normal"
                 >
                     github.com/username
                 </a>
@@ -32,11 +32,11 @@ export const Footer: React.FC = () => {
                     href={LINKS.LINKEDIN !== '#' ? LINKS.LINKEDIN : "https://linkedin.com/in/username"}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-sm font-sans text-text-tertiary hover:text-text-primary transition-colors duration-200"
+                    className="text-sm font-sans text-text-tertiary hover:text-text-primary transition-colors duration-200 tracking-normal"
                 >
                     linkedin.com/in/username
                 </a>
-                <span className="text-sm font-sans text-text-tertiary">
+                <span className="text-sm font-sans text-text-tertiary tracking-normal">
                     (optional) notes
                 </span>
             </div>

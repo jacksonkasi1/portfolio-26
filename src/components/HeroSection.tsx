@@ -171,7 +171,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
 
                 {/* Identity Block */}
                 <motion.div variants={itemVariants} className="flex flex-col">
-                    <h1 className="text-2xl text-text-primary leading-8 font-normal antialiased">
+                    <h1 className="text-2xl text-text-primary leading-8 font-normal antialiased tracking-tight">
                         {identityName}{' '}
                         <span className="italic font-serif text-text-secondary inline font-normal">
                             {identityValueProp}
@@ -181,10 +181,10 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
 
                 {/* Bio Block */}
                 <motion.div variants={itemVariants} className="flex flex-col gap-6">
-                    <p className="text-base leading-relaxed">
+                    <p className="text-base leading-relaxed tracking-normal">
                         {bioContext}
                     </p>
-                    <p className="text-base leading-relaxed">
+                    <p className="text-base leading-relaxed tracking-normal">
                         {bioPhilosophy}
                     </p>
                 </motion.div>
