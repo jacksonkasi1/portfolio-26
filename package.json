@@ -12,12 +12,17 @@
     "destroy": "sh .deploy/destroy.sh"
   },
   "dependencies": {
+    "@fontsource/geist-sans": "^5.2.5",
+    "@tailwindcss/typography": "^0.5.19",
     "framer-motion": "^12.28.1",
+    "geist": "^1.5.1",
     "lucide-react": "^0.562.0",
     "player.style": "^0.3.1",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
+    "react-markdown": "^10.1.0",
     "react-router-dom": "^7.13.0",
+    "remark-gfm": "^4.0.1",
     "youtube-video-element": "^1.8.1"
   },
   "devDependencies": {
