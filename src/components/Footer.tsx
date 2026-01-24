@@ -1,41 +1,72 @@
 import React from 'react';
-import { motion } from 'framer-motion';
+import { motion, useReducedMotion } from 'framer-motion';
 
 // ** import config
 import { LINKS } from '../config/links';
 
 export const Footer: React.FC = () => {
+    const shouldReduceMotion = useReducedMotion();
+
+    const containerVariants = {
+        hidden: { opacity: 0 },
+        visible: {
+            opacity: 1,
+            transition: {
+                staggerChildren: 0.1,
+                delayChildren: 0.05,
+            },
+        },
+    };
+
+    const itemVariants = {
+        hidden: {
+            opacity: 0,
+            y: shouldReduceMotion ? 0 : 12
+        },
+        visible: {
+            opacity: 1,
+            y: 0,
+            transition: {
+                duration: 0.6,
+                ease: [0.25, 0.1, 0.25, 1.0] as const
+            }
+        }
+    };
+
     return (
         <motion.footer
             className="max-w-[740px] mx-auto px-5 pb-20 pt-8 bg-canvas-default text-text-primary"
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true, margin: "10%" }}
-            transition={{ duration: 0.6, ease: "easeOut" }}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: "-10%" }}
+            variants={containerVariants}
         >
             <div className="flex flex-col gap-4 items-start">
-                <a
+                <motion.a
+                    variants={itemVariants}
                     href={`mailto:${LINKS.EMAIL}`}
                     className="text-sm font-sans text-text-tertiary hover:text-text-primary transition-colors duration-200 tracking-normal"
                 >
                     {LINKS.EMAIL}
-                </a>
-                <a
+                </motion.a>
+                <motion.a
+                    variants={itemVariants}
                     href={LINKS.GITHUB}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-sm font-sans text-text-tertiary hover:text-text-primary transition-colors duration-200 tracking-normal"
                 >
                     {LINKS.GITHUB.replace('https://', '')}
-                </a>
-                <a
+                </motion.a>
+                <motion.a
+                    variants={itemVariants}
                     href={LINKS.LINKEDIN}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-sm font-sans text-text-tertiary hover:text-text-primary transition-colors duration-200 tracking-normal"
                 >
                     {LINKS.LINKEDIN.replace('https://', '')}
-                </a>
+                </motion.a>
             </div>
         </motion.footer>
     );
