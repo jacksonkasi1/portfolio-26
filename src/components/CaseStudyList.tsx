@@ -2,14 +2,7 @@ import React from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
-
-export interface CaseStudy {
-    id: string;
-    domain: string;
-    title: string;
-    supporting?: string;
-    link: string;
-}
+import type { CaseStudy } from '../types';
 
 interface CaseStudyListProps {
     cases: CaseStudy[];
