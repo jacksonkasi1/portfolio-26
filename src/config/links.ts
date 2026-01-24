@@ -4,8 +4,10 @@
  */
 
 export const LINKS = {
-    LINKEDIN: '#',
+    LINKEDIN: 'https://linkedin.com/in/username',
     RESUME: '#',
+    EMAIL: 'email@domain.com',
+    GITHUB: 'https://github.com/username',
 } as const;
 
 export type LinkKey = keyof typeof LINKS;

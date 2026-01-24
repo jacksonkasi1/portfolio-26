@@ -15,26 +15,26 @@ export const Footer: React.FC = () => {
         >
             <div className="flex flex-col gap-4 items-start">
                 <a
-                    href="mailto:email@domain.com"
+                    href={`mailto:${LINKS.EMAIL}`}
                     className="text-sm font-sans text-text-tertiary hover:text-text-primary transition-colors duration-200 tracking-normal"
                 >
-                    email@domain.com
+                    {LINKS.EMAIL}
                 </a>
                 <a
-                    href="https://github.com/username"
+                    href={LINKS.GITHUB}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-sm font-sans text-text-tertiary hover:text-text-primary transition-colors duration-200 tracking-normal"
                 >
-                    github.com/username
+                    {LINKS.GITHUB.replace('https://', '')}
                 </a>
                 <a
-                    href={LINKS.LINKEDIN !== '#' ? LINKS.LINKEDIN : "https://linkedin.com/in/username"}
+                    href={LINKS.LINKEDIN}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-sm font-sans text-text-tertiary hover:text-text-primary transition-colors duration-200 tracking-normal"
                 >
-                    linkedin.com/in/username
+                    {LINKS.LINKEDIN.replace('https://', '')}
                 </a>
                 <span className="text-sm font-sans text-text-tertiary tracking-normal">
                     (optional) notes
