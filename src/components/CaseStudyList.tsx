@@ -17,16 +17,7 @@ interface CaseStudyListProps {
 export const CaseStudyList: React.FC<CaseStudyListProps> = ({ cases }) => {
     const shouldReduceMotion = useReducedMotion();
 
-    const containerVariants = {
-        hidden: { opacity: 0 },
-        visible: {
-            opacity: 1,
-            transition: {
-                staggerChildren: 0.1,
-                delayChildren: 0.2,
-            },
-        },
-    };
+
 
     const itemVariants = {
         hidden: {
@@ -63,14 +54,14 @@ export const CaseStudyList: React.FC<CaseStudyListProps> = ({ cases }) => {
     };
 
     return (
-        <motion.section
-            className="max-w-[740px] mx-auto px-5 py-8 bg-canvas-default"
-            initial="hidden"
-            whileInView="visible" // Animate when scrolled into view
-            viewport={{ once: true, margin: "-10%" }}
-            variants={containerVariants}
-        >
-            <motion.h2 variants={itemVariants} className="font-serif text-2xl text-text-primary mb-8 tracking-tight">
+        <section className="max-w-[740px] mx-auto px-5 py-8 bg-canvas-default">
+            <motion.h2
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true, margin: "0px 0px -5% 0px" }}
+                variants={itemVariants}
+                className="font-serif text-2xl text-text-primary mb-8 tracking-tight"
+            >
                 Case Studies
             </motion.h2>
 
@@ -78,6 +69,9 @@ export const CaseStudyList: React.FC<CaseStudyListProps> = ({ cases }) => {
                 {cases.map((study) => (
                     <motion.div
                         key={study.id}
+                        initial="hidden"
+                        whileInView="visible"
+                        viewport={{ once: true, margin: "0px 0px -5% 0px" }}
                         variants={itemVariants}
                         className="flex flex-col gap-2 group cursor-pointer"
                     >
@@ -114,6 +108,6 @@ export const CaseStudyList: React.FC<CaseStudyListProps> = ({ cases }) => {
                     </motion.div>
                 ))}
             </div>
-        </motion.section>
+        </section>
     );
 };

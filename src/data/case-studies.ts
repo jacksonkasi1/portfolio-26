@@ -21,5 +21,19 @@ export const CASE_STUDIES: CaseStudy[] = [
         title: 'CLI-first cloud infrastructure provisioning',
         supporting: 'Reducing context switching for DevOps engineers by bringing GUI capabilities directly into the terminal.',
         link: '/case/devtools-cli'
-    }
+    },
+    {
+        id: '4',
+        domain: 'Developer Tools',
+        title: 'CLI-first cloud infrastructure provisioning',
+        supporting: 'Reducing context switching for DevOps engineers by bringing GUI capabilities directly into the terminal.',
+        link: '/case/devtools-cli'
+    },
+    {
+        id: '5',
+        domain: 'Developer Tools',
+        title: 'CLI-first cloud infrastructure provisioning',
+        supporting: 'Reducing context switching for DevOps engineers by bringing GUI capabilities directly into the terminal.',
+        link: '/case/devtools-cli'
+    },
 ];

@@ -33,8 +33,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
         visible: {
             opacity: 1,
             transition: {
-                staggerChildren: shouldReduceMotion ? 0 : 0.1,
-                delayChildren: shouldReduceMotion ? 0 : 0.2,
+                staggerChildren: shouldReduceMotion ? 0 : 0.05,
+                delayChildren: 0,
             },
         },
     };
