@@ -2,11 +2,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap');
 
 @import "tailwindcss";
+@plugin "@tailwindcss/typography";
 
 @theme {
     /* -- Typography -- */
     --font-serif: "Newsreader", serif;
-    --font-sans: "Geist", "Inter", sans-serif;
+    --font-sans: "Geist Sans", "Geist", sans-serif;
     --font-mono: "Geist Mono", monospace;
 
     /* -- Colors (Semantic Mapping) -- */
@@ -64,6 +65,15 @@
 }
 
 @layer base {
+
+    html,
+    body {
+        font-family: var(--font-sans);
+        color: var(--text-secondary);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
     h1 {
         font-family: var(--font-serif);
         letter-spacing: -0.3px;
