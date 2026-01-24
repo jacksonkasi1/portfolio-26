@@ -36,9 +36,6 @@ export const Footer: React.FC = () => {
                 >
                     {LINKS.LINKEDIN.replace('https://', '')}
                 </a>
-                <span className="text-sm font-sans text-text-tertiary tracking-normal">
-                    (optional) notes
-                </span>
             </div>
         </motion.footer>
     );
