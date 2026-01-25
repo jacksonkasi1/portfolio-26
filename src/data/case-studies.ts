@@ -4,6 +4,57 @@ import type { CaseStudy } from '../types';
 export const CASE_STUDIES: CaseStudy[] = [
     {
         id: '1',
+        title: 'Zero Downtime PostgreSQL Migration',
+        domain: 'Backend / DevOps / Database',
+        supporting: 'Eliminate deployment risk with zero-downtime migrations using feature flags and dual-write patterns.',
+        link: '/case/zero-downtime-migration',
+        client: 'Technical Deep Dive',
+        role: 'Lead Backend Engineer',
+        timeline: 'December 16, 2024',
+        heroMedia: {
+            type: 'image',
+            src: '/src/assets/images/zero-downtime-migration.jpg',
+            alt: 'Zero Downtime Migration Architecture',
+            caption: 'Migration Architecture',
+            meta: 'DevCycle + Drizzle'
+        },
+        description: 'Protect revenue streams during infrastructure upgrades. A zero-downtime migration strategy that eliminates maintenance windows.',
+        problem: 'Moving a live database is risky. Usually, you have to shut down the app (downtime). If the migration fails, you are stuck with broken data and no easy way to go back.',
+        solution: 'I built a system that writes to both databases at once. This keeps the app online (zero downtime) and lets us instantly switch back if anything breaks.',
+        impact: [
+            '0% Revenue Impact during migration',
+            'Eliminated maintenance windows entirely',
+            'Reduced engineering overhead by avoiding API rewrites',
+            'Instant (<50ms) risk mitigation via feature flags'
+        ],
+        resourceLinks: [
+            { label: 'Read Article', url: 'https://dev.to/jacksonkasi/zero-downtime-postgresql-migration-my-journey-with-devcycle-23lg' },
+            { label: 'GitHub Repo', url: 'https://github.com/jacksonkasi0/geo-feature-flag-db-migration/tree/master/apps/server' }
+        ],
+        markdownContent: `
+## The Challenge: Risk-Free Migrations
+
+Migrating live databases is terrifying. Traditional methods involve maintenance windows (downtime) or complex replication scripts. If something breaks, rolling back is slow and painful. I wanted a way to migrate without stopping the world.
+
+## The Solution: The Dual-Write Proxy
+
+Instead of rewriting every API endpoint to handle the migration, I intercepted the database layer itself.
+
+### Key Architecture
+*   **ORM Proxy Pattern**: I wrapped Drizzle ORM in a Javascript Proxy. This allowed me to intercept all database calls (\`findMany\`, \`insert\`, etc.) without changing business logic.
+*   **Dual-Write / Conditional-Read**: The proxy checks Feature Flags (DevCycle) to decide:
+    *   **Write**: To both Old and New databases (Dual Write).
+    *   **Read**: From Old OR New database based on the user's cohort (Canary Deployment).
+*   **Zero Downtime**: Since the app writes to both, we can switch reads instantly. If the new DB fails, we flip the flag back, and users never notice.
+
+### Tech Stack
+*   **Drizzle ORM**: For type-safe database interactions.
+*   **DevCycle**: For low-latency feature flag evaluation.
+*   **PostgreSQL**: The source and target databases.
+`
+    },
+    {
+        id: '2',
         title: 'Content Magic - AI Content Generator for Figma',
         domain: 'Design Tool / AI / Plugin',
         supporting: 'A Figma plugin that paints your designs with AI-powered text and images, eliminating Lorem Ipsum forever.',
@@ -54,7 +105,7 @@ Built in collaboration with [Aswin Jayaraj](https://www.linkedin.com/in/aswin-ja
 `
     },
     {
-        id: '2',
+        id: '3',
         title: 'Tiger SQL - PostgreSQL Schema Visualizer & Designer',
         domain: 'Database Tool / AI / Open Source',
         supporting: 'An AI-powered online tool to visualize and design PostgreSQL schemas with visual designer and MCP integration.',
@@ -104,7 +155,7 @@ Built with React, React Flow for the visual interface, AI SDK, and integrated wi
 `
     },
     {
-        id: '3',
+        id: '4',
         title: 'Redesigning the reconciliation workflow for high-volume traders',
         domain: 'Fintech / Enterprise',
         supporting: 'Automating manual matching processes to reduce errors and settlement time by 40%.',
@@ -144,7 +195,7 @@ We designed a system that flips the workflow. Instead of verifying what's right 
 `
     },
     {
-        id: '4',
+        id: '5',
         title: 'Unified patient data view for emergency response teams',
         domain: 'Healthcare / B2B',
         supporting: 'Aggregating fragmented medical records into a scannable, real-time interface for critical care contexts.',
@@ -166,7 +217,7 @@ We designed a system that flips the workflow. Instead of verifying what's right 
         ]
     },
     {
-        id: '5',
+        id: '6',
         title: 'CLI-first cloud infrastructure provisioning for DevOps',
         domain: 'DevTools / CLI',
         client: 'OpenSource Foundation',
