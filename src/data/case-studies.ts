@@ -154,6 +154,59 @@ Peacock India isn't just a README. It is a comprehensive engineering operating s
     },
     {
         id: '4',
+        title: 'TNKS Data Table - Enterprise React Component',
+        domain: 'UI Component / Open Source',
+        supporting: 'Stop building data tables from scratch. An enterprise-grade component that handles sorting, filtering, and export out of the box.',
+        link: '/case/tnks-data-table',
+        client: 'Open Source',
+        role: 'Creator & Lead Maintainer',
+        timeline: '2024–Present',
+        heroMedia: {
+            type: 'image',
+            src: '/src/assets/images/tnks-data-table.png',
+            alt: 'TNKS Data Table Interface',
+            caption: 'Enterprise Data Table',
+            meta: 'v1.0 Release'
+        },
+        description: 'Stop building data tables from scratch. An enterprise-grade component that handles sorting, filtering, and export out of the box.',
+        problem: 'Building a good data table takes weeks. You need sorting, filtering, server-side pagination, and export. Doing this from scratch for every project is a massive waste of time.',
+        solution: 'I built a powerful, drop-in Data Table component. It handles all the complex logic (URL state, sorting, export) automatically. Developers just plug it in and save weeks of work.',
+        impact: [
+            'Reduced implementation time from 2 weeks to 10 minutes',
+            'Standardized UX across all dashboards',
+            'Zero-maintenance export and filtering logic',
+            'Used in 5+ production apps'
+        ],
+        resourceLinks: [
+            { label: 'Live Demo', url: 'https://tnks-data-table.vercel.app/' },
+            { label: 'GitHub', url: 'https://github.com/jacksonkasi1/tnks-data-table' },
+            { label: 'Documentation', url: 'https://tnks-docs.vercel.app/docs' },
+            { label: 'Read Article', url: 'https://dev.to/jacksonkasi/i-built-an-enterprise-grade-data-table-for-nextjs-now-available-via-shadcn-registry-406h' }
+        ],
+        markdownContent: `
+## The Challenge: Reinventing the Wheel
+
+Data tables are the backbone of admin panels, but they are surprisingly hard to build right. Developers waste weeks implementing the same features (sorting, filtering, pagination) for every new project. It's repetitive, boring, and error-prone.
+
+> "We need a table. Simple, right?" — Famous last words before 2 weeks of development.
+
+## The Solution: TNKS Data Table
+
+I built a "write once, use everywhere" data table component. It abstracts away the complex logic so developers can focus on the data, not the table implementation.
+
+### Key Features
+*   **One-Line Installation**: Add it to any project via Shadcn CLI.
+*   **Server-Side Intelligence**: Automatically handles URL state sync for deep-linking.
+*   **Enterprise Ready**: Built-in support for Excel Export, Bulk Actions, and Column Visibility.
+
+### Tech Stack
+*   **TanStack Table v8**: The headless engine.
+*   **Shadcn UI**: For accessible, beautiful components.
+*   **Next.js**: Optimized for server-side performance.
+`
+    },
+    {
+        id: '5',
         title: 'Tiger SQL - PostgreSQL Schema Visualizer & Designer',
         domain: 'Database Tool / AI / Open Source',
         supporting: 'An AI-powered online tool to visualize and design PostgreSQL schemas with visual designer and MCP integration.',
@@ -203,7 +256,7 @@ Built with React, React Flow for the visual interface, AI SDK, and integrated wi
 `
     },
     {
-        id: '5',
+        id: '6',
         title: 'Redesigning the reconciliation workflow for high-volume traders',
         domain: 'Fintech / Enterprise',
         supporting: 'Automating manual matching processes to reduce errors and settlement time by 40%.',
@@ -243,7 +296,7 @@ We designed a system that flips the workflow. Instead of verifying what's right 
 `
     },
     {
-        id: '6',
+        id: '7',
         title: 'Unified patient data view for emergency response teams',
         domain: 'Healthcare / B2B',
         supporting: 'Aggregating fragmented medical records into a scannable, real-time interface for critical care contexts.',
@@ -265,7 +318,7 @@ We designed a system that flips the workflow. Instead of verifying what's right 
         ]
     },
     {
-        id: '7',
+        id: '8',
         title: 'CLI-first cloud infrastructure provisioning for DevOps',
         domain: 'DevTools / CLI',
         client: 'OpenSource Foundation',
