@@ -15,10 +15,6 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
         const saved = localStorage.getItem('theme');
         if (saved === 'dark' || saved === 'light') return saved;
 
-        // Fallback to system preference
-        if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-            return 'dark';
-        }
         return 'light';
     });
 
