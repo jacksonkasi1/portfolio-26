@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://portfolio-26-396134003585.us-central1.run.app/sitemap.xml
