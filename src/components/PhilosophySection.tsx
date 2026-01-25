@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 
-export const AboutSection: React.FC = () => {
+export const PhilosophySection: React.FC = () => {
     const shouldReduceMotion = useReducedMotion();
 
     const containerVariants = {
@@ -39,7 +39,7 @@ export const AboutSection: React.FC = () => {
             variants={containerVariants}
         >
             <motion.h2 variants={itemVariants} className="font-serif text-2xl text-text-primary mb-8 tracking-tight">
-                About
+                Philosophy
             </motion.h2>
 
             <div className="flex flex-col gap-3 max-w-prose">

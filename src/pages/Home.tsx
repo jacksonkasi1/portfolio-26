@@ -1,6 +1,6 @@
 import { HeroSection } from '../components/HeroSection';
 import { CaseStudyList } from '../components/CaseStudyList';
-import { AboutSection } from '../components/AboutSection';
+import { PhilosophySection } from '../components/PhilosophySection';
 import { Footer } from '../components/Footer';
 import { CASE_STUDIES } from '../data/case-studies';
 
@@ -16,7 +16,7 @@ export function Home() {
                 utilityActions={['LinkedIn', 'Resume']}
             />
             <CaseStudyList cases={CASE_STUDIES} />
-            <AboutSection />
+            <PhilosophySection />
             <Footer />
         </div>
     )
