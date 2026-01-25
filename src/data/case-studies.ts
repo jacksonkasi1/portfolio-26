@@ -4,6 +4,56 @@ import type { CaseStudy } from '../types';
 export const CASE_STUDIES: CaseStudy[] = [
     {
         id: '1',
+        title: 'Tiger SQL - PostgreSQL Schema Visualizer & Designer',
+        domain: 'Database Tool / AI / Open Source',
+        supporting: 'An AI-powered online tool to visualize and design Supabase database schemas with visual designer and MCP integration.',
+        link: '/case/tiger-sql',
+        client: 'Open Source',
+        role: 'Creator & Lead Developer',
+        timeline: '2025–Present',
+        heroMedia: {
+            type: 'video',
+            src: 'o2BqJwsG4T8',
+            caption: 'Tiger SQL Demo',
+            meta: 'Video'
+        },
+        description: 'Architect, validate, and ship PostgreSQL schemas instantly. Context-aware AI meets node-based visual design.',
+        problem: 'Writing complex schemas in raw SQL is a cognitive bottleneck. It creates invisible technical debt and slows down feature delivery.',
+        solution: 'Tiger SQL replaces mental overhead with visual clarity. It unites a drag-and-drop designer with AI assistance to ship production schemas 10x faster.',
+        impact: [
+            'Visual Schema Designer for intuitive modeling',
+            'AI-Powered Assistant enhanced with MCP',
+            'Seamless PostgreSQL Integration',
+            'Open Source with active community contributions'
+        ],
+        resourceLinks: [
+            { label: 'Live App', url: 'https://tiger-sql.vercel.app/' },
+            { label: 'GitHub Repo', url: 'https://github.com/jacksonkasi1/tiger-sql' },
+            { label: 'Demo Video', url: 'https://www.youtube.com/watch?v=o2BqJwsG4T8' }
+        ],
+        markdownContent: `
+## The Challenge: Visualizing Complexity
+
+Database schemas can quickly become complex webs of tables and relationships. Managing this in raw SQL or basic table views is cognitively demanding. I wanted to create a tool that makes schema design visual, intuitive, and intelligent.
+
+## The Solution: Tiger SQL
+
+Tiger SQL combines a powerful visual node-based editor with an AI assistant that understands the context of your database.
+
+### Key Features
+*   **Visual Schema Designer**: Drag-and-drop interface to design your tables and relationships.
+*   **AI-Powered Assistant**: Chat with your database to generate migration scripts, explain schema structures, and suggest optimizations.
+*   **PostgreSQL Connection**: Connect to any PostgreSQL database (including Supabase) via connection string to instantly capture and visualize production schemas.
+*   **Secure & Private**: Local-first architecture ensuring your database credentials stay secure.
+*   **Built-in pg-aiguide**: Pre-integrated with **Timescale's** AI knowledge base for instant PostgreSQL best practices and documentation.
+
+### Tech Stack
+
+Built with React, React Flow for the visual interface, AI SDK, and integrated with modern AI APIs. Open source and community-driven.
+`
+    },
+    {
+        id: '2',
         title: 'Redesigning the reconciliation workflow for high-volume traders',
         domain: 'Fintech / Enterprise',
         supporting: 'Automating manual matching processes to reduce errors and settlement time by 40%.',
@@ -43,7 +93,7 @@ We designed a system that flips the workflow. Instead of verifying what's right 
 `
     },
     {
-        id: '2',
+        id: '3',
         title: 'Unified patient data view for emergency response teams',
         domain: 'Healthcare / B2B',
         supporting: 'Aggregating fragmented medical records into a scannable, real-time interface for critical care contexts.',
@@ -65,7 +115,7 @@ We designed a system that flips the workflow. Instead of verifying what's right 
         ]
     },
     {
-        id: '3',
+        id: '4',
         title: 'CLI-first cloud infrastructure provisioning for DevOps',
         domain: 'DevTools / CLI',
         client: 'OpenSource Foundation',
