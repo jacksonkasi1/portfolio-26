@@ -4,6 +4,57 @@ import type { CaseStudy } from '../types';
 export const CASE_STUDIES: CaseStudy[] = [
     {
         id: '1',
+        title: 'Content Magic - AI Content Generator for Figma',
+        domain: 'Design Tool / AI / Plugin',
+        supporting: 'A Figma plugin that paints your designs with AI-powered text and images, eliminating Lorem Ipsum forever.',
+        link: '/case/content-magic',
+        client: 'Community Project',
+        role: 'Creator & Lead Developer',
+        timeline: '2024–Present',
+        heroMedia: {
+            type: 'image',
+            src: '/src/assets/images/content-magic.png',
+            alt: 'Content Magic Plugin Interface',
+            caption: 'Figma Plugin Interface',
+            meta: 'Version 27'
+        },
+        description: 'Accelerate design velocity by eliminating dummy data. Context-aware AI that populates realistic content instantly.',
+        problem: 'Manual content population is a non-strategic time sink. It breaks creative flow, delays reviews, and forces designers into data entry.',
+        solution: 'Content Magic automates the mundane. It integrates generative AI directly into Figma, transforming placeholders into contextual production-ready assets in one click.',
+        impact: [
+            'Automated text & image generation for large files',
+            'Smart resizing that learns user preferences',
+            'Iterated through 27+ versions based on community feedback',
+            'Featured in Figma Community with 5-star reviews'
+        ],
+        resourceLinks: [
+            { label: 'Website', url: 'https://www.contentmagic.app/' },
+            { label: 'Figma Community', url: 'https://www.figma.com/community/plugin/1333674966735319438/content-magic' },
+            { label: 'Video Demo', url: '#' }
+        ],
+        markdownContent: `
+## The Challenge: The "Lorem Ipsum" Trap
+
+Every designer knows the pain of "Lorem Ipsum." It looks fine in a mockup but breaks the illusion of reality. Manually writing realistic copy or hunting for Unsplash images for 50 cards is a massive time sink.
+
+> "I don't need generic placeholders. I need content that fits the context."
+
+## The Solution: Content Magic
+
+Content Magic is an AI-powered Figma plugin that understands your design context.
+
+### Key Features
+*   **Context-Aware Generation**: Select a layer, describe what you need, and let AI fill it.
+*   **Bulk Operations**: Populate entire grids or lists with unique content in one click.
+*   **Smart Resizing**: The plugin anticipates content length and adjusts your layout constraints automatically.
+*   **Continuous Evolution**: We've shipped 27 versions in 6 months, adding features like "Random & Sequence Data" and "Large File Support" based on direct user feedback.
+
+### Collaborators
+Built in collaboration with [Aswin Jayaraj](https://www.linkedin.com/in/aswin-jayaraj-969744192/) and [VT Shreeram](https://www.linkedin.com/in/vtshreeram).
+`
+    },
+    {
+        id: '2',
         title: 'Tiger SQL - PostgreSQL Schema Visualizer & Designer',
         domain: 'Database Tool / AI / Open Source',
         supporting: 'An AI-powered online tool to visualize and design PostgreSQL schemas with visual designer and MCP integration.',
@@ -53,7 +104,7 @@ Built with React, React Flow for the visual interface, AI SDK, and integrated wi
 `
     },
     {
-        id: '2',
+        id: '3',
         title: 'Redesigning the reconciliation workflow for high-volume traders',
         domain: 'Fintech / Enterprise',
         supporting: 'Automating manual matching processes to reduce errors and settlement time by 40%.',
@@ -93,7 +144,7 @@ We designed a system that flips the workflow. Instead of verifying what's right 
 `
     },
     {
-        id: '3',
+        id: '4',
         title: 'Unified patient data view for emergency response teams',
         domain: 'Healthcare / B2B',
         supporting: 'Aggregating fragmented medical records into a scannable, real-time interface for critical care contexts.',
@@ -115,7 +166,7 @@ We designed a system that flips the workflow. Instead of verifying what's right 
         ]
     },
     {
-        id: '4',
+        id: '5',
         title: 'CLI-first cloud infrastructure provisioning for DevOps',
         domain: 'DevTools / CLI',
         client: 'OpenSource Foundation',
