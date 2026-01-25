@@ -1,7 +1,7 @@
 import React from 'react';
 import { m, useReducedMotion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight } from './icons/Icons';
 import type { CaseStudy } from '../types';
 
 interface CaseStudyListProps {

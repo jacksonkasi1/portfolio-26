@@ -3,7 +3,7 @@ import React from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { motion, useScroll } from 'framer-motion';
 import { CASE_STUDIES } from '../data/case-studies';
-import { X, ArrowUpRight } from 'lucide-react';
+import { X, ArrowUpRight } from '../components/icons/Icons';
 
 // Video Player Imports
 import YoutubeVideo from 'youtube-video-element/react';

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Moon, Sun } from 'lucide-react';
+import { Moon, Sun } from './icons/Icons';
 import { m } from 'framer-motion';
 import { useTheme } from '../context/ThemeContext';
 

@@ -16,7 +16,6 @@
     "@tailwindcss/typography": "^0.5.19",
     "framer-motion": "^12.28.1",
     "geist": "^1.5.1",
-    "lucide-react": "^0.562.0",
     "player.style": "^0.3.1",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
@@ -41,9 +40,6 @@
     "tailwindcss": "^4.1.18",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.46.4",
-    "vite": "npm:rolldown-vite@7.2.5"
-  },
-  "overrides": {
-    "vite": "npm:rolldown-vite@7.2.5"
+    "vite": "^6.0.0"
   }
 }

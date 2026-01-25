@@ -11,12 +11,29 @@ export default defineConfig({
       output: {
         manualChunks(id) {
           if (id.includes('node_modules')) {
-            if (id.includes('react') || id.includes('framer-motion')) {
-              return 'vendor';
+            // Check specific libraries first
+            if (id.includes('framer-motion')) {
+              return 'motion';
             }
-            if (id.includes('lucide-react')) {
-              return 'ui';
+            if (id.includes('react-markdown') || id.includes('remark') || id.includes('rehype')) {
+              return 'markdown';
             }
+            if (id.includes('youtube') || id.includes('player')) {
+              return 'media';
+            }
+            if (id.includes('react-dom') || id.includes('react-router-dom') || id.includes('/react/')) {
+              return 'vendor-react';
+            }
+            // Aggressive splitting to find the bloat
+            if (id.includes('node_modules')) {
+              const parts = id.toString().split('node_modules/');
+              if (parts.length > 1) {
+                const pkgName = parts[1].split('/')[0].toString();
+                return `vendor-${pkgName.replace('@', '').replace(/[\\/]/g, '-')}`;
+              }
+            }
+            // Group remaining vendors
+            return 'vendor';
           }
         }
       }

@@ -1,6 +1,6 @@
 import React from 'react';
 import { m, useReducedMotion } from 'framer-motion';
-import { Sparkles, ArrowUpRight } from 'lucide-react';
+import { Sparkles, ArrowUpRight } from './icons/Icons';
 import LinkedInIcon from '../assets/icons/LinkedIn';
 import GDriveIcon from '../assets/icons/GDrive';
 
