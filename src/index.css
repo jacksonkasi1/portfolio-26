@@ -104,6 +104,11 @@
         line-height: 1.625;
     }
 
+    strong {
+        color: var(--text-primary);
+        font-weight: 600;
+    }
+
     button {
         font-family: var(--font-sans);
         color: var(--text-primary);
