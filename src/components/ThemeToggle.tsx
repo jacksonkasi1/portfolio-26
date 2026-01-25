@@ -3,13 +3,17 @@ import { Moon, Sun } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { useTheme } from '../context/ThemeContext';
 
-export const ThemeToggle: React.FC = () => {
+interface ThemeToggleProps {
+    className?: string;
+}
+
+export const ThemeToggle: React.FC<ThemeToggleProps> = ({ className = '' }) => {
     const { theme, toggleTheme } = useTheme();
 
     return (
         <motion.button
             onClick={toggleTheme}
-            className="hidden md:block fixed top-6 right-6 z-50 p-2 rounded-xl bg-canvas-subtle text-text-primary hover:bg-text-primary hover:text-canvas-default transition-colors duration-200 border border-border-subtle"
+            className={`p-2 rounded-xl bg-canvas-subtle text-text-primary hover:bg-text-primary hover:text-canvas-default transition-colors duration-200 border border-border-subtle ${className}`}
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             aria-label={`Switch to ${theme === 'light' ? 'dark' : 'light'} mode`}

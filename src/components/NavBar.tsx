@@ -1,5 +1,6 @@
 import { Link, useLocation } from 'react-router-dom';
 import { motion } from 'framer-motion';
+import { ThemeToggle } from './ThemeToggle';
 
 export const NavBar = () => {
     const location = useLocation();
@@ -19,7 +20,7 @@ export const NavBar = () => {
             className="fixed top-0 w-full z-50 pointer-events-none"
         >
             <div className="max-w-[740px] mx-auto px-5 py-8 flex justify-end pointer-events-auto">
-                <div className="flex gap-8 text-sm font-medium tracking-wide text-text-secondary">
+                <div className="flex items-center gap-8 text-sm font-medium tracking-wide text-text-secondary">
                     {isHome ? (
                         <button
                             onClick={scrollToWork}
@@ -39,6 +40,7 @@ export const NavBar = () => {
                     >
                         About
                     </Link>
+                    <ThemeToggle />
                 </div>
             </div>
         </motion.nav>

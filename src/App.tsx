@@ -4,7 +4,7 @@ import { About } from './pages/About';
 import { CaseStudyDetail } from './pages/CaseStudyDetail';
 import { useEffect } from 'react';
 import { ThemeProvider } from './context/ThemeContext';
-import { ThemeToggle } from './components/ThemeToggle';
+
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -21,7 +21,6 @@ function App() {
     <ThemeProvider>
       <Router>
         <ScrollToTop />
-        <ThemeToggle />
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
