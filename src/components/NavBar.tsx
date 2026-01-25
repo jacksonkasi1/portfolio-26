@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router-dom';
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 import { ThemeToggle } from './ThemeToggle';
 
 export const NavBar = () => {
@@ -16,7 +16,7 @@ export const NavBar = () => {
     };
 
     return (
-        <motion.nav
+        <m.nav
             className="fixed top-0 w-full z-50 pointer-events-none"
         >
             <div className="max-w-[740px] mx-auto px-5 py-8 flex justify-end pointer-events-auto">
@@ -43,6 +43,6 @@ export const NavBar = () => {
                     <ThemeToggle />
                 </div>
             </div>
-        </motion.nav>
+        </m.nav>
     );
 };

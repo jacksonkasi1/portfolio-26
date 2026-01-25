@@ -1,5 +1,5 @@
 import React from 'react';
-import { motion, useReducedMotion } from 'framer-motion';
+import { m, useReducedMotion } from 'framer-motion';
 
 export const PhilosophySection: React.FC = () => {
     const shouldReduceMotion = useReducedMotion();
@@ -31,28 +31,28 @@ export const PhilosophySection: React.FC = () => {
     };
 
     return (
-        <motion.section
+        <m.section
             className="max-w-[740px] mx-auto px-5 py-8 bg-canvas-default text-text-primary"
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: "-10%" }}
             variants={containerVariants}
         >
-            <motion.h2 variants={itemVariants} className="font-serif text-2xl text-text-primary mb-8 tracking-tight">
+            <m.h2 variants={itemVariants} className="font-serif text-2xl text-text-primary mb-8 tracking-tight">
                 Philosophy
-            </motion.h2>
+            </m.h2>
 
             <div className="flex flex-col gap-3 max-w-prose">
-                <motion.p variants={itemVariants} className="text-base leading-relaxed text-text-secondary tracking-normal">
+                <m.p variants={itemVariants} className="text-base leading-relaxed text-text-secondary tracking-normal">
                     I focus on building accessible, high-performance interfaces that respect user agency.
-                </motion.p>
-                <motion.p variants={itemVariants} className="text-base leading-relaxed text-text-secondary tracking-normal">
+                </m.p>
+                <m.p variants={itemVariants} className="text-base leading-relaxed text-text-secondary tracking-normal">
                     I care about subtle interactions, semantic structure, and typographic rhythm.
-                </motion.p>
-                <motion.p variants={itemVariants} className="text-base leading-relaxed text-text-secondary tracking-normal">
+                </m.p>
+                <m.p variants={itemVariants} className="text-base leading-relaxed text-text-secondary tracking-normal">
                     I prefer working in collaborative teams where design and engineering speak the same language.
-                </motion.p>
+                </m.p>
             </div>
-        </motion.section>
+        </m.section>
     );
 };

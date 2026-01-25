@@ -20,19 +20,23 @@ function ScrollToTop() {
   return null;
 }
 
+import { LazyMotion, domAnimation } from 'framer-motion';
+
 function App() {
   return (
     <ThemeProvider>
-      <Router>
-        <ScrollToTop />
-        <Suspense fallback={<PageLoader />}>
-          <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/about" element={<About />} />
-            <Route path="/case-study/:id" element={<CaseStudyDetail />} />
-          </Routes>
-        </Suspense>
-      </Router>
+      <LazyMotion features={domAnimation}>
+        <Router>
+          <ScrollToTop />
+          <Suspense fallback={<PageLoader />}>
+            <Routes>
+              <Route path="/" element={<Home />} />
+              <Route path="/about" element={<About />} />
+              <Route path="/case-study/:id" element={<CaseStudyDetail />} />
+            </Routes>
+          </Suspense>
+        </Router>
+      </LazyMotion>
     </ThemeProvider>
   )
 }

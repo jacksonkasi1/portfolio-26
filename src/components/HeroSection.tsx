@@ -1,5 +1,5 @@
 import React from 'react';
-import { motion, useReducedMotion } from 'framer-motion';
+import { m, useReducedMotion } from 'framer-motion';
 import { Sparkles, ArrowUpRight } from 'lucide-react';
 import LinkedInIcon from '../assets/icons/LinkedIn';
 import GDriveIcon from '../assets/icons/GDrive';
@@ -154,7 +154,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
     };
 
     return (
-        <motion.section
+        <m.section
             className="max-w-[740px] mx-auto px-5 pt-32 pb-8 bg-canvas-default text-text-primary"
             initial="hidden"
             animate="visible"
@@ -164,37 +164,37 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
             <article className="flex flex-col gap-6" aria-label="Introduction">
                 {/* Anchor Mark */}
                 {anchorVisible && (
-                    <motion.div variants={itemVariants} className="mb-2">
+                    <m.div variants={itemVariants} className="mb-2">
                         <Sparkles className="w-6 h-6 text-text-primary" strokeWidth={2.5} aria-hidden="true" />
-                    </motion.div>
+                    </m.div>
                 )}
 
                 {/* Identity Block */}
-                <motion.div variants={itemVariants} className="flex flex-col">
+                <m.div variants={itemVariants} className="flex flex-col">
                     <h1 className="text-2xl text-text-primary leading-8 font-normal antialiased tracking-tight">
                         {identityName}{' '}
                         <span className="text-text-secondary inline font-normal">
                             {identityValueProp}
                         </span>
                     </h1>
-                </motion.div>
+                </m.div>
 
                 {/* Bio Block */}
-                <motion.div variants={itemVariants} className="flex flex-col gap-6">
+                <m.div variants={itemVariants} className="flex flex-col gap-6">
                     <p className="text-base leading-relaxed tracking-normal">
                         {bioContext}
                     </p>
                     <p className="text-base leading-relaxed tracking-normal">
                         {bioPhilosophy}
                     </p>
-                </motion.div>
+                </m.div>
             </article>
 
             {/* ACTION FLOW (Active) */}
-            <motion.div variants={itemVariants} className="mt-6 py-4">
+            <m.div variants={itemVariants} className="mt-6 py-4">
                 <div className="flex flex-row gap-4 items-center">
                     {utilityActions.map((label) => (
-                        <motion.div
+                        <m.div
                             key={label}
                             className="relative"
                             initial="initial"
@@ -205,7 +205,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                             {/* FLOATING COMPOSITION */}
                             <div className="absolute left-1/2 bottom-full mb-6 w-0 h-0 flex items-center justify-center z-10 pointer-events-none">
                                 {/* 1. Main Content Card (Placeholder) */}
-                                <motion.div
+                                <m.div
                                     variants={cardVariants}
                                     className="absolute w-40 h-24 bg-white border border-border-subtle rounded-lg shadow-lg overflow-hidden flex flex-col p-2"
                                     style={{
@@ -216,20 +216,20 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                                     <div className="w-full h-2/3 bg-canvas-subtle rounded-sm mb-2" />
                                     <div className="w-2/3 h-2 bg-canvas-subtle rounded-full" />
                                     <div className="w-1/2 h-2 bg-canvas-subtle rounded-full mt-1" />
-                                </motion.div>
+                                </m.div>
 
                                 {/* 2. Floating Icon Badge */}
-                                <motion.div
+                                <m.div
                                     variants={label === 'LinkedIn' ? badgeVariants : badgeVariantsLeft}
                                     className="absolute shadow-xl rounded-lg overflow-hidden"
                                     style={{ width: 44, height: 44 }}
                                     aria-hidden="true"
                                 >
                                     {label === 'LinkedIn' ? <LinkedInIcon width="100%" height="100%" /> : <GDriveIcon width="100%" height="100%" />}
-                                </motion.div>
+                                </m.div>
                             </div>
 
-                            <motion.a
+                            <m.a
                                 href={label === 'LinkedIn' ? LINKS.LINKEDIN : LINKS.RESUME}
                                 target="_blank"
                                 rel="noopener noreferrer"
@@ -240,14 +240,14 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                                 aria-label={label === 'LinkedIn' ? 'Visit LinkedIn profile' : 'Download resume'}
                             >
                                 <span className="relative z-10">{label}</span>
-                                <motion.span variants={arrowVariants} className="relative z-10 flex items-center">
+                                <m.span variants={arrowVariants} className="relative z-10 flex items-center">
                                     <ArrowUpRight className="w-3.5 h-3.5" strokeWidth={2} />
-                                </motion.span>
-                            </motion.a>
-                        </motion.div>
+                                </m.span>
+                            </m.a>
+                        </m.div>
                     ))}
                 </div>
-            </motion.div>
-        </motion.section>
+            </m.div>
+        </m.section>
     );
 };

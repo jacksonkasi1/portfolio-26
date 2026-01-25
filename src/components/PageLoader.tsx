@@ -1,16 +1,16 @@
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 
 export const PageLoader = () => {
     return (
         <div className="min-h-screen flex items-center justify-center bg-canvas-default">
             <div className="flex flex-col items-center gap-4">
-                <motion.div
+                <m.div
                     className="flex gap-1.5"
                     initial="initial"
                     animate="animate"
                 >
                     {[0, 1, 2].map((i) => (
-                        <motion.div
+                        <m.div
                             key={i}
                             className="w-1.5 h-1.5 bg-text-primary rounded-full"
                             variants={{
@@ -26,7 +26,7 @@ export const PageLoader = () => {
                             }}
                         />
                     ))}
-                </motion.div>
+                </m.div>
                 {/* Optional: Add a subtle text if needed, but keeping it minimal is better for "meaningful" & "small" */}
             </div>
         </div>

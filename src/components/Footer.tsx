@@ -1,5 +1,5 @@
 import React from 'react';
-import { motion, useReducedMotion } from 'framer-motion';
+import { m, useReducedMotion } from 'framer-motion';
 
 // ** import config
 import { LINKS } from '../config/links';
@@ -34,26 +34,26 @@ export const Footer: React.FC = () => {
     };
 
     return (
-        <motion.footer
+        <m.footer
             className="max-w-[740px] mx-auto px-5 pb-20 pt-8 bg-canvas-default text-text-primary"
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: "-10%" }}
             variants={containerVariants}
         >
-            <motion.h2 variants={itemVariants} className="font-serif text-2xl text-text-primary mb-8 tracking-tight">
+            <m.h2 variants={itemVariants} className="font-serif text-2xl text-text-primary mb-8 tracking-tight">
                 Connect
-            </motion.h2>
+            </m.h2>
 
             <div className="flex flex-col gap-4 items-start">
-                <motion.a
+                <m.a
                     variants={itemVariants}
                     href={`mailto:${LINKS.EMAIL}`}
                     className="text-sm font-sans text-text-tertiary hover:text-text-primary transition-colors duration-200 tracking-normal"
                 >
                     {LINKS.EMAIL}
-                </motion.a>
-                <motion.a
+                </m.a>
+                <m.a
                     variants={itemVariants}
                     href={LINKS.GITHUB}
                     target="_blank"
@@ -61,8 +61,8 @@ export const Footer: React.FC = () => {
                     className="text-sm font-sans text-text-tertiary hover:text-text-primary transition-colors duration-200 tracking-normal"
                 >
                     {LINKS.GITHUB.replace('https://', '')}
-                </motion.a>
-                <motion.a
+                </m.a>
+                <m.a
                     variants={itemVariants}
                     href={LINKS.LINKEDIN}
                     target="_blank"
@@ -70,8 +70,8 @@ export const Footer: React.FC = () => {
                     className="text-sm font-sans text-text-tertiary hover:text-text-primary transition-colors duration-200 tracking-normal"
                 >
                     {LINKS.LINKEDIN.replace('https://', '')}
-                </motion.a>
+                </m.a>
             </div>
-        </motion.footer>
+        </m.footer>
     );
 };

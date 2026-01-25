@@ -1,5 +1,5 @@
 import React from 'react';
-import { motion, useReducedMotion } from 'framer-motion';
+import { m, useReducedMotion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import type { CaseStudy } from '../types';
@@ -49,7 +49,7 @@ export const CaseStudyList: React.FC<CaseStudyListProps> = ({ cases }) => {
 
     return (
         <section id="work" className="max-w-[740px] mx-auto px-5 py-8 bg-canvas-default">
-            <motion.h2
+            <m.h2
                 initial="hidden"
                 whileInView="visible"
                 viewport={{ once: true, margin: "0px 0px -5% 0px" }}
@@ -57,7 +57,7 @@ export const CaseStudyList: React.FC<CaseStudyListProps> = ({ cases }) => {
                 className="font-serif text-2xl text-text-primary mb-8 tracking-tight"
             >
                 Case Studies
-            </motion.h2>
+            </m.h2>
 
             <div className="flex flex-col gap-16">
                 {cases.map((study) => (
@@ -66,7 +66,7 @@ export const CaseStudyList: React.FC<CaseStudyListProps> = ({ cases }) => {
                         to={`/case-study/${study.id}`}
                         className="block group cursor-pointer text-text-primary no-underline"
                     >
-                        <motion.div
+                        <m.div
                             initial="hidden"
                             whileInView="visible"
                             viewport={{ once: true, margin: "0px 0px -5% 0px" }}
@@ -92,18 +92,18 @@ export const CaseStudyList: React.FC<CaseStudyListProps> = ({ cases }) => {
 
                             {/* 4. ACTION */}
                             <div className="mt-4">
-                                <motion.span
+                                <m.span
                                     className="text-[13px] px-4 py-2 rounded-full inline-flex items-center gap-1.5 bg-canvas-subtle text-text-primary hover:bg-text-primary hover:text-canvas-default transition-colors duration-200 overflow-hidden"
                                     initial="initial"
                                     whileHover="hover"
                                 >
                                     View case
-                                    <motion.span variants={arrowVariants}>
+                                    <m.span variants={arrowVariants}>
                                         <ArrowRight className="w-3.5 h-3.5" strokeWidth={2} />
-                                    </motion.span>
-                                </motion.span>
+                                    </m.span>
+                                </m.span>
                             </div>
-                        </motion.div>
+                        </m.div>
                     </Link>
                 ))}
             </div>
