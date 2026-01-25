@@ -211,6 +211,56 @@ I built a "write once, use everywhere" data table component. It abstracts away t
     },
     {
         id: '5',
+        title: '300+ Trucks - Scalable GPS Tracking',
+        domain: 'IoT / High Scale / Serverless',
+        supporting: 'A high-performance GPS ingestion engine handling 300+ trucks in real-time for just $20/month.',
+        link: '/case/gps-tracking',
+        client: 'Logistics Tech',
+        role: 'Lead Architect',
+        timeline: '2024',
+        heroMedia: {
+            type: 'image',
+            src: '/src/assets/images/gps-tracking.webp',
+            alt: 'Real-time GPS Tracking Dashboard',
+            caption: 'Live Fleet Tracking System',
+            meta: 'Cloudflare + Redis'
+        },
+        description: 'A high-performance GPS ingestion engine handling 300+ trucks in real-time for just $20/month.',
+        problem: 'Traditional SaaS solutions cost $15–20/truck/month. For a fleet of 300, this meant $6,000/month ($72k/year) in recurring costs.',
+        solution: 'I engineered a serverless edge pipeline using Cloudflare Workers and Upstash Redis. It handles 4M+ requests/month with sub-second latency, bypassing expensive cloud overhead.',
+        impact: [
+            'Slashed operating costs by 99% ($6,000 → $20/month)',
+            'Real-time tracking for 300+ concurrent trucks',
+            '0.27s average response time at scale',
+            'Scaled to 4M+ requests/month'
+        ],
+        resourceLinks: [
+            { label: 'Read Case Study', url: 'https://www.peacockindia.in/blog/how-we-built-a-scalable-gps-tracking-system' }
+        ],
+        markdownContent: `
+## The Challenge: The Cloud Cost Trap
+
+Scaling a real-time GPS system is expensive. Traditional cloud providers charge heavily for high-frequency writes (300 trucks x 1 ping/sec). We were facing a bill of **$6,000/month** just to keep the lights on.
+
+> "We need enterprise-grade tracking, but we can't pay enterprise-grade prices."
+
+## The Solution: Edge Computing Architecture
+
+Instead of paying for idle servers, I built an event-driven architecture on the Edge.
+
+### Key Innovations
+*   **Edge Ingestion**: Using **Cloudflare Workers** to process GPS signals close to the device, reducing latency to <50ms.
+*   **Ephemeral Storage**: Using **Upstash Redis** for "hot" location data, expiring old points automatically to save storage costs.
+*   **Smart batching**: Aggregating writes to reduce database costs by 90%.
+
+### Tech Stack
+*   **Cloudflare Workers**: For serverless compute.
+*   **Upstash Redis**: For low-latency state.
+*   **Next.js**: For the visualization dashboard.
+`
+    },
+    {
+        id: '6',
         title: 'Tiger SQL - PostgreSQL Schema Visualizer & Designer',
         domain: 'Database Tool / AI / Open Source',
         supporting: 'An AI-powered online tool to visualize and design PostgreSQL schemas with visual designer and MCP integration.',
@@ -260,7 +310,7 @@ Built with React, React Flow for the visual interface, AI SDK, and integrated wi
 `
     },
     {
-        id: '6',
+        id: '7',
         title: 'Redesigning the reconciliation workflow for high-volume traders',
         domain: 'Fintech / Enterprise',
         supporting: 'Automating manual matching processes to reduce errors and settlement time by 40%.',
@@ -300,7 +350,7 @@ We designed a system that flips the workflow. Instead of verifying what's right 
 `
     },
     {
-        id: '7',
+        id: '8',
         title: 'Unified patient data view for emergency response teams',
         domain: 'Healthcare / B2B',
         supporting: 'Aggregating fragmented medical records into a scannable, real-time interface for critical care contexts.',
@@ -322,7 +372,7 @@ We designed a system that flips the workflow. Instead of verifying what's right 
         ]
     },
     {
-        id: '8',
+        id: '9',
         title: 'CLI-first cloud infrastructure provisioning for DevOps',
         domain: 'DevTools / CLI',
         client: 'OpenSource Foundation',
