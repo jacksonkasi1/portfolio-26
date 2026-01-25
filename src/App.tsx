@@ -2,7 +2,7 @@ import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-route
 import { Home } from './pages/Home';
 import { useEffect, lazy, Suspense } from 'react';
 import { ThemeProvider } from './context/ThemeContext';
-
+import { PageLoader } from './components/PageLoader';
 import { CaseStudyDetail } from './pages/CaseStudyDetail';
 
 // Lazy load pages
@@ -25,7 +25,7 @@ function App() {
     <ThemeProvider>
       <Router>
         <ScrollToTop />
-        <Suspense fallback={<div className="min-h-screen bg-canvas-default text-text-primary flex items-center justify-center">Loading...</div>}>
+        <Suspense fallback={<PageLoader />}>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
@@ -37,4 +37,3 @@ function App() {
   )
 }
 export default App
-
