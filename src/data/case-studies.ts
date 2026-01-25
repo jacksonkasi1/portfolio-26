@@ -13,7 +13,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         timeline: '2024–Present',
         heroMedia: {
             type: 'image',
-            src: '/src/assets/images/content-magic.png',
+            src: '/src/assets/images/content-magic.jpg',
             alt: 'Content Magic Plugin Interface',
             caption: 'Figma Plugin Interface',
             meta: 'Version 27'
