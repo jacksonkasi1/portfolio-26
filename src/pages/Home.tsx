@@ -3,10 +3,12 @@ import { CaseStudyList } from '../components/CaseStudyList';
 import { PhilosophySection } from '../components/PhilosophySection';
 import { Footer } from '../components/Footer';
 import { CASE_STUDIES } from '../data/case-studies';
+import { NavBar } from '../components/NavBar';
 
 export function Home() {
     return (
         <div className="min-h-screen">
+            <NavBar />
             <HeroSection
                 anchorVisible={true}
                 identityName="Jackson Kasi."
