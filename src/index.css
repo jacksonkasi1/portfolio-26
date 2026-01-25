@@ -104,7 +104,8 @@
         line-height: 1.625;
     }
 
-    strong {
+    strong,
+    .prose strong {
         color: var(--text-primary);
         font-weight: 600;
     }
