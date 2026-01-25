@@ -64,23 +64,20 @@ export const ArrowRight: React.FC<IconProps> = ({ size = 24, strokeWidth = 2, cl
 
 export const Sparkles: React.FC<IconProps> = ({ size = 24, strokeWidth = 2, className = '', ...props }) => (
     <svg
-        xmlns="http://www.w3.org/2000/svg"
+        xmlns='http://www.w3.org/2000/svg'
         width={size}
         height={size}
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
+        fill='none'
+        stroke='currentColor'
+        strokeLinecap='round'
+        strokeLinejoin='round'
         strokeWidth={strokeWidth}
-        strokeLinecap="round"
-        strokeLinejoin="round"
         className={className}
         {...props}
+        viewBox='0 0 24 24'
     >
-        <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L12 3Z" />
-        <path d="M5 3v4" />
-        <path d="M9 5H5" />
-        <path d="M19 15v4" />
-        <path d="M23 17h-4" />
+        <path d='M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594zM20 2v4M22 4h-4'></path>
+        <circle cx='4' cy='20' r='2'></circle>
     </svg>
 );
 
