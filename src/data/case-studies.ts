@@ -226,7 +226,7 @@ I built a "write once, use everywhere" data table component. It abstracts away t
             meta: 'Cloudflare + Redis'
         },
         description: 'A high-performance GPS ingestion engine handling 300+ trucks in real-time for just $20/month.',
-        problem: 'Traditional SaaS solutions cost $15–20/truck/month. For a fleet of 300, this meant $6,000/month ($72k/year) in recurring costs.',
+        problem: 'Traditional SaaS solutions cost $15–20/truck/month. For a fleet of 300+, this meant $6,000/month ($72k/year) in recurring costs.',
         solution: 'I engineered a serverless edge pipeline using Cloudflare Workers and Upstash Redis. It handles 4M+ requests/month with sub-second latency, bypassing expensive cloud overhead.',
         impact: [
             'Slashed operating costs by 99% ($6,000 → $20/month)',
@@ -240,7 +240,7 @@ I built a "write once, use everywhere" data table component. It abstracts away t
         markdownContent: `
 ## The Challenge: The Cloud Cost Trap
 
-Scaling a real-time GPS system is expensive. Traditional cloud providers charge heavily for high-frequency writes (300 trucks x 1 ping/sec). We were facing a bill of **$6,000/month** just to keep the lights on.
+Scaling a real-time GPS system is expensive. Traditional cloud providers charge heavily for high-frequency writes (300+ trucks x 1 ping/sec). We were facing a bill of **$6,000/month** just to keep the lights on.
 
 > "We need enterprise-grade tracking, but we can't pay enterprise-grade prices."
 
