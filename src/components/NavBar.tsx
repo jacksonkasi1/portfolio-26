@@ -16,9 +16,6 @@ export const NavBar = () => {
 
     return (
         <motion.nav
-            initial={{ opacity: 0, y: -10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.2 }}
             className="fixed top-0 w-full z-50 pointer-events-none"
         >
             <div className="max-w-[740px] mx-auto px-5 py-8 flex justify-end pointer-events-auto">
@@ -26,7 +23,7 @@ export const NavBar = () => {
                     {isHome ? (
                         <button
                             onClick={scrollToWork}
-                            className="hover:text-text-primary transition-colors cursor-pointer"
+                            className="bg-transparent hover:bg-transparent hover:text-text-primary transition-colors cursor-pointer p-0 font-medium"
                         >
                             Work
                         </button>
