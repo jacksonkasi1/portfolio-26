@@ -1,6 +1,13 @@
 
 import type { CaseStudy } from '../types';
 
+// ** import images
+import gpsTracking from '../assets/images/gps-tracking.webp';
+import zeroDowntime from '../assets/images/zero-downtime-migration.jpg';
+import tnksTbl from '../assets/images/tnks-tbl.png';
+import peacockIndia from '../assets/images/peacock-india.jpg';
+import contentMagic from '../assets/images/content-magic.jpg';
+
 export const CASE_STUDIES: CaseStudy[] = [
     {
         id: '1',
@@ -13,7 +20,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         timeline: '2024',
         heroMedia: {
             type: 'image',
-            src: '/src/assets/images/gps-tracking.webp',
+            src: gpsTracking,
             alt: 'Real-time GPS Tracking Dashboard',
             caption: 'Live Fleet Tracking System',
             meta: 'Cloudflare + Redis'
@@ -63,7 +70,7 @@ Instead of paying for idle servers, I built an event-driven architecture on the 
         timeline: 'December 16, 2024',
         heroMedia: {
             type: 'image',
-            src: '/src/assets/images/zero-downtime-migration.jpg',
+            src: zeroDowntime,
             alt: 'Zero Downtime Migration Architecture',
             caption: 'Migration Architecture',
             meta: 'DevCycle + Drizzle'
@@ -84,7 +91,7 @@ Instead of paying for idle servers, I built an event-driven architecture on the 
         markdownContent: `
 ## The Challenge: Risk-Free Migrations
 
-Migrating live databases is terrifying. Traditional methods involve maintenance windows (downtime) or complex replication scripts. If something breaks, rolling back is slow and painful. I wanted a way to migrate without stopping the world.
+Migrating live databases is terrifying. Traditional methods involve maintenance windows (downtime) or complex replication scripts. If something breaks, rolling back is slow and painful. I wanted to create a way to migrate without stopping the world.
 
 ## The Solution: The Dual-Write Proxy
 
@@ -114,7 +121,7 @@ Instead of rewriting every API endpoint to handle the migration, I intercepted t
         timeline: '2024–Present',
         heroMedia: {
             type: 'image',
-            src: '/src/assets/images/tnks-tbl.png',
+            src: tnksTbl,
             alt: 'TNKS Data Table Interface',
             caption: 'Enterprise Data Table',
             meta: 'v1.0 Release'
@@ -171,7 +178,7 @@ I built a "write once, use everywhere" data table component. It abstracts away t
         timeline: '2024',
         heroMedia: {
             type: 'image',
-            src: '/src/assets/images/peacock-india.jpg',
+            src: peacockIndia,
             alt: 'Peacock India Documentation',
             caption: 'Engineering Standards Platform',
             meta: 'Documentation'
@@ -269,7 +276,7 @@ Built with React, React Flow for the visual interface, AI SDK, and integrated wi
         timeline: '2024–Present',
         heroMedia: {
             type: 'image',
-            src: '/src/assets/images/content-magic.jpg',
+            src: contentMagic,
             alt: 'Content Magic Plugin Interface',
             caption: 'Figma Plugin Interface',
             meta: 'Version 27'
@@ -310,3 +317,4 @@ Built in collaboration with [Aswin Jayaraj](https://www.linkedin.com/in/aswin-ja
 `
     }
 ];
+
