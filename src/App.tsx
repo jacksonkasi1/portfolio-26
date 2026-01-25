@@ -3,11 +3,11 @@ import { Home } from './pages/Home';
 import { useEffect, lazy, Suspense } from 'react';
 import { ThemeProvider } from './context/ThemeContext';
 import { PageLoader } from './components/PageLoader';
-import { CaseStudyDetail } from './pages/CaseStudyDetail';
+
 
 // Lazy load pages
 const About = lazy(() => import('./pages/About').then(module => ({ default: module.About })));
-// const CaseStudyDetail = lazy(() => import('./pages/CaseStudyDetail').then(module => ({ default: module.CaseStudyDetail })));
+const CaseStudyDetail = lazy(() => import('./pages/CaseStudyDetail').then(module => ({ default: module.CaseStudyDetail })));
 
 
 function ScrollToTop() {
