@@ -4,6 +4,56 @@ import type { CaseStudy } from '../types';
 export const CASE_STUDIES: CaseStudy[] = [
     {
         id: '1',
+        title: '300+ Trucks - Scalable GPS Tracking',
+        domain: 'IoT / High Scale / Serverless',
+        supporting: 'A high-performance GPS ingestion engine handling 300+ trucks in real-time for just $20/month.',
+        link: '/case/gps-tracking',
+        client: 'Logistics Tech',
+        role: 'Lead Architect',
+        timeline: '2024',
+        heroMedia: {
+            type: 'image',
+            src: '/src/assets/images/gps-tracking.webp',
+            alt: 'Real-time GPS Tracking Dashboard',
+            caption: 'Live Fleet Tracking System',
+            meta: 'Cloudflare + Redis'
+        },
+        description: 'A high-performance GPS ingestion engine handling 300+ trucks in real-time for just $20/month.',
+        problem: 'Traditional SaaS solutions cost $15–20/truck/month. For a fleet of 300+, this meant $6,000/month ($72k/year) in recurring costs.',
+        solution: 'I engineered a serverless edge pipeline using Cloudflare Workers and Upstash Redis. It handles 4M+ requests/month with sub-second latency, bypassing expensive cloud overhead.',
+        impact: [
+            'Slashed operating costs by 99% ($6,000 → $20/month)',
+            'Real-time tracking for 300+ concurrent trucks',
+            '0.27s average response time at scale',
+            'Scaled to 4M+ requests/month'
+        ],
+        resourceLinks: [
+            { label: 'Read Case Study', url: 'https://www.peacockindia.in/blog/how-we-built-a-scalable-gps-tracking-system' }
+        ],
+        markdownContent: `
+## The Challenge: The Cloud Cost Trap
+
+Scaling a real-time GPS system is expensive. Traditional cloud providers charge heavily for high-frequency writes (300+ trucks x 1 ping/sec). We were facing a bill of **$6,000/month** just to keep the lights on.
+
+> "We need enterprise-grade tracking, but we can't pay enterprise-grade prices."
+
+## The Solution: Edge Computing Architecture
+
+Instead of paying for idle servers, I built an event-driven architecture on the Edge.
+
+### Key Innovations
+*   **Edge Ingestion**: Using **Cloudflare Workers** to process GPS signals close to the device, reducing latency to <50ms.
+*   **Ephemeral Storage**: Using **Upstash Redis** for "hot" location data, expiring old points automatically to save storage costs.
+*   **Smart batching**: Aggregating writes to reduce database costs by 90%.
+
+### Tech Stack
+*   **Cloudflare Workers**: For serverless compute.
+*   **Upstash Redis**: For low-latency state.
+*   **Next.js**: For the visualization dashboard.
+`
+    },
+    {
+        id: '2',
         title: 'Zero Downtime PostgreSQL Migration',
         domain: 'Backend / DevOps / Database',
         supporting: 'Eliminate deployment risk with zero-downtime migrations using feature flags and dual-write patterns.',
@@ -54,106 +104,7 @@ Instead of rewriting every API endpoint to handle the migration, I intercepted t
 `
     },
     {
-        id: '2',
-        title: 'Content Magic - AI Content Generator for Figma',
-        domain: 'Design Tool / AI / Plugin',
-        supporting: 'A Figma plugin that paints your designs with AI-powered text and images, eliminating Lorem Ipsum forever.',
-        link: '/case/content-magic',
-        client: 'Community Project',
-        role: 'Creator & Lead Developer',
-        timeline: '2024–Present',
-        heroMedia: {
-            type: 'image',
-            src: '/src/assets/images/content-magic.jpg',
-            alt: 'Content Magic Plugin Interface',
-            caption: 'Figma Plugin Interface',
-            meta: 'Version 27'
-        },
-        description: 'Accelerate design velocity by eliminating dummy data. Context-aware AI that populates realistic content instantly.',
-        problem: 'Manual content population is a non-strategic time sink. It breaks creative flow, delays reviews, and forces designers into data entry.',
-        solution: 'Content Magic automates the mundane. It integrates generative AI directly into Figma, transforming placeholders into contextual production-ready assets in one click.',
-        impact: [
-            'Automated text & image generation for large files',
-            'Smart resizing that learns user preferences',
-            'Iterated through 27+ versions based on community feedback',
-            'Featured in Figma Community with 5-star reviews'
-        ],
-        resourceLinks: [
-            { label: 'Website', url: 'https://www.contentmagic.app/' },
-            { label: 'Figma Community', url: 'https://www.figma.com/community/plugin/1333674966735319438/content-magic' },
-            { label: 'Video Demo', url: '#' }
-        ],
-        markdownContent: `
-## The Challenge: The "Lorem Ipsum" Trap
-
-Every designer knows the pain of "Lorem Ipsum." It looks fine in a mockup but breaks the illusion of reality. Manually writing realistic copy or hunting for Unsplash images for 50 cards is a massive time sink.
-
-> "I don't need generic placeholders. I need content that fits the context."
-
-## The Solution: Content Magic
-
-Content Magic is an AI-powered Figma plugin that understands your design context.
-
-### Key Features
-*   **Context-Aware Generation**: Select a layer, describe what you need, and let AI fill it.
-*   **Bulk Operations**: Populate entire grids or lists with unique content in one click.
-*   **Smart Resizing**: The plugin anticipates content length and adjusts your layout constraints automatically.
-*   **Continuous Evolution**: We've shipped 27 versions in 6 months, adding features like "Random & Sequence Data" and "Large File Support" based on direct user feedback.
-
-### Collaborators
-Built in collaboration with [Aswin Jayaraj](https://www.linkedin.com/in/aswin-jayaraj-969744192/) and [VT Shreeram](https://www.linkedin.com/in/vtshreeram).
-`
-    },
-    {
         id: '3',
-        title: 'Peacock India - Engineering Excellence Standards',
-        domain: 'Developer Experience / Engineering Standards',
-        supporting: 'Scaling engineering quality. A comprehensive knowledge base to standardize coding practices and reduce technical debt across teams.',
-        link: '/case/peacock-india',
-        client: 'Internal Initiative',
-        role: 'Lead Author & Architect',
-        timeline: '2024',
-        heroMedia: {
-            type: 'image',
-            src: '/src/assets/images/peacock-india.jpg',
-            alt: 'Peacock India Documentation',
-            caption: 'Engineering Standards Platform',
-            meta: 'Documentation'
-        },
-        description: 'Scaling engineering quality. A comprehensive knowledge base to standardize coding practices and reduce technical debt across teams.',
-        problem: 'When every developer writes code differently, it slows everything down. Onboarding takes months, and code reviews become endless debates.',
-        solution: 'I built a centralized rulebook for code and security. Now, everyone follows the same standard, cutting onboarding time and shipping faster.',
-        impact: [
-            'Reduced onboarding time by 40%',
-            'Eliminated subjective code reviews',
-            'Standardized quality across 12+ products',
-            'Adopted by 140+ developers'
-        ],
-        resourceLinks: [
-            { label: 'Live Docs', url: 'https://peacockindia.mintlify.app/introduction' },
-            { label: 'GitHub', url: 'https://github.com/jacksonkasi1/docs' }
-        ],
-        markdownContent: `
-## The Challenge: The Cost of Inconsistency
-
-As engineering teams grow, quality often drops. Junior developers reinvent the wheel, and senior developers waste hours debating code style in Pull Requests. This "invisible debt" slows down every single release.
-
-## The Solution: A Single Source of Truth
-
-Peacock India isn't just a README. It is a comprehensive engineering operating system.
-
-### Key Pillars
-*   **Codified Standards**: Explicit rules for Naming, Project Structure, and Error Handling. No more guessing.
-*   **Security by Design**: Standardized patterns for Auth, API security, and Data protection.
-*   **Onboarding Accelerator**: A structured path that takes a new hire from "Day 1" to "First Merge" in record time.
-
-### Tech Stack
-*   **Mintlify**: for beautiful, search-optimized documentation.
-*   **Markdown/MDX**: for maintainable content.
-`
-    },
-    {
-        id: '4',
         title: 'TNKS Data Table - Enterprise React Component',
         domain: 'UI Component / Open Source',
         supporting: 'Stop building data tables from scratch. An enterprise-grade component that handles sorting, filtering, and export out of the box.',
@@ -210,57 +161,55 @@ I built a "write once, use everywhere" data table component. It abstracts away t
 `
     },
     {
-        id: '5',
-        title: '300+ Trucks - Scalable GPS Tracking',
-        domain: 'IoT / High Scale / Serverless',
-        supporting: 'A high-performance GPS ingestion engine handling 300+ trucks in real-time for just $20/month.',
-        link: '/case/gps-tracking',
-        client: 'Logistics Tech',
-        role: 'Lead Architect',
+        id: '4',
+        title: 'Peacock India - Engineering Excellence Standards',
+        domain: 'Developer Experience / Engineering Standards',
+        supporting: 'Scaling engineering quality. A comprehensive knowledge base to standardize coding practices and reduce technical debt across teams.',
+        link: '/case/peacock-india',
+        client: 'Internal Initiative',
+        role: 'Lead Author & Architect',
         timeline: '2024',
         heroMedia: {
             type: 'image',
-            src: '/src/assets/images/gps-tracking.webp',
-            alt: 'Real-time GPS Tracking Dashboard',
-            caption: 'Live Fleet Tracking System',
-            meta: 'Cloudflare + Redis'
+            src: '/src/assets/images/peacock-india.jpg',
+            alt: 'Peacock India Documentation',
+            caption: 'Engineering Standards Platform',
+            meta: 'Documentation'
         },
-        description: 'A high-performance GPS ingestion engine handling 300+ trucks in real-time for just $20/month.',
-        problem: 'Traditional SaaS solutions cost $15–20/truck/month. For a fleet of 300+, this meant $6,000/month ($72k/year) in recurring costs.',
-        solution: 'I engineered a serverless edge pipeline using Cloudflare Workers and Upstash Redis. It handles 4M+ requests/month with sub-second latency, bypassing expensive cloud overhead.',
+        description: 'Scaling engineering quality. A comprehensive knowledge base to standardize coding practices and reduce technical debt across teams.',
+        problem: 'When every developer writes code differently, it slows everything down. Onboarding takes months, and code reviews become endless debates.',
+        solution: 'I built a centralized rulebook for code and security. Now, everyone follows the same standard, cutting onboarding time and shipping faster.',
         impact: [
-            'Slashed operating costs by 99% ($6,000 → $20/month)',
-            'Real-time tracking for 300+ concurrent trucks',
-            '0.27s average response time at scale',
-            'Scaled to 4M+ requests/month'
+            'Reduced onboarding time by 40%',
+            'Eliminated subjective code reviews',
+            'Standardized quality across 12+ products',
+            'Adopted by 140+ developers'
         ],
         resourceLinks: [
-            { label: 'Read Case Study', url: 'https://www.peacockindia.in/blog/how-we-built-a-scalable-gps-tracking-system' }
+            { label: 'Live Docs', url: 'https://peacockindia.mintlify.app/introduction' },
+            { label: 'GitHub', url: 'https://github.com/jacksonkasi1/docs' }
         ],
         markdownContent: `
-## The Challenge: The Cloud Cost Trap
+## The Challenge: The Cost of Inconsistency
 
-Scaling a real-time GPS system is expensive. Traditional cloud providers charge heavily for high-frequency writes (300+ trucks x 1 ping/sec). We were facing a bill of **$6,000/month** just to keep the lights on.
+As engineering teams grow, quality often drops. Junior developers reinvent the wheel, and senior developers waste hours debating code style in Pull Requests. This "invisible debt" slows down every single release.
 
-> "We need enterprise-grade tracking, but we can't pay enterprise-grade prices."
+## The Solution: A Single Source of Truth
 
-## The Solution: Edge Computing Architecture
+Peacock India isn't just a README. It is a comprehensive engineering operating system.
 
-Instead of paying for idle servers, I built an event-driven architecture on the Edge.
-
-### Key Innovations
-*   **Edge Ingestion**: Using **Cloudflare Workers** to process GPS signals close to the device, reducing latency to <50ms.
-*   **Ephemeral Storage**: Using **Upstash Redis** for "hot" location data, expiring old points automatically to save storage costs.
-*   **Smart batching**: Aggregating writes to reduce database costs by 90%.
+### Key Pillars
+*   **Codified Standards**: Explicit rules for Naming, Project Structure, and Error Handling. No more guessing.
+*   **Security by Design**: Standardized patterns for Auth, API security, and Data protection.
+*   **Onboarding Accelerator**: A structured path that takes a new hire from "Day 1" to "First Merge" in record time.
 
 ### Tech Stack
-*   **Cloudflare Workers**: For serverless compute.
-*   **Upstash Redis**: For low-latency state.
-*   **Next.js**: For the visualization dashboard.
+*   **Mintlify**: for beautiful, search-optimized documentation.
+*   **Markdown/MDX**: for maintainable content.
 `
     },
     {
-        id: '6',
+        id: '5',
         title: 'Tiger SQL - PostgreSQL Schema Visualizer & Designer',
         domain: 'Database Tool / AI / Open Source',
         supporting: 'An AI-powered online tool to visualize and design PostgreSQL schemas with visual designer and MCP integration.',
@@ -309,5 +258,55 @@ Tiger SQL combines a powerful visual node-based editor with an AI assistant that
 Built with React, React Flow for the visual interface, AI SDK, and integrated with modern AI APIs. Open source and community-driven.
 `
     },
+    {
+        id: '6',
+        title: 'Content Magic - AI Content Generator for Figma',
+        domain: 'Design Tool / AI / Plugin',
+        supporting: 'A Figma plugin that paints your designs with AI-powered text and images, eliminating Lorem Ipsum forever.',
+        link: '/case/content-magic',
+        client: 'Community Project',
+        role: 'Creator & Lead Developer',
+        timeline: '2024–Present',
+        heroMedia: {
+            type: 'image',
+            src: '/src/assets/images/content-magic.jpg',
+            alt: 'Content Magic Plugin Interface',
+            caption: 'Figma Plugin Interface',
+            meta: 'Version 27'
+        },
+        description: 'Accelerate design velocity by eliminating dummy data. Context-aware AI that populates realistic content instantly.',
+        problem: 'Manual content population is a non-strategic time sink. It breaks creative flow, delays reviews, and forces designers into data entry.',
+        solution: 'Content Magic automates the mundane. It integrates generative AI directly into Figma, transforming placeholders into contextual production-ready assets in one click.',
+        impact: [
+            'Automated text & image generation for large files',
+            'Smart resizing that learns user preferences',
+            'Iterated through 27+ versions based on community feedback',
+            'Featured in Figma Community with 5-star reviews'
+        ],
+        resourceLinks: [
+            { label: 'Website', url: 'https://www.contentmagic.app/' },
+            { label: 'Figma Community', url: 'https://www.figma.com/community/plugin/1333674966735319438/content-magic' },
+            { label: 'Video Demo', url: '#' }
+        ],
+        markdownContent: `
+## The Challenge: The "Lorem Ipsum" Trap
 
+Every designer knows the pain of "Lorem Ipsum." It looks fine in a mockup but breaks the illusion of reality. Manually writing realistic copy or hunting for Unsplash images for 50 cards is a massive time sink.
+
+> "I don't need generic placeholders. I need content that fits the context."
+
+## The Solution: Content Magic
+
+Content Magic is an AI-powered Figma plugin that understands your design context.
+
+### Key Features
+*   **Context-Aware Generation**: Select a layer, describe what you need, and let AI fill it.
+*   **Bulk Operations**: Populate entire grids or lists with unique content in one click.
+*   **Smart Resizing**: The plugin anticipates content length and adjusts your layout constraints automatically.
+*   **Continuous Evolution**: We've shipped 27 versions in 6 months, adding features like "Random & Sequence Data" and "Large File Support" based on direct user feedback.
+
+### Collaborators
+Built in collaboration with [Aswin Jayaraj](https://www.linkedin.com/in/aswin-jayaraj-969744192/) and [VT Shreeram](https://www.linkedin.com/in/vtshreeram).
+`
+    }
 ];
