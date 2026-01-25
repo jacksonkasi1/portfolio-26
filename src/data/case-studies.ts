@@ -163,7 +163,7 @@ Peacock India isn't just a README. It is a comprehensive engineering operating s
         timeline: '2024–Present',
         heroMedia: {
             type: 'image',
-            src: '/src/assets/images/tnks-data-table.png',
+            src: '/src/assets/images/tnks-tbl.png',
             alt: 'TNKS Data Table Interface',
             caption: 'Enterprise Data Table',
             meta: 'v1.0 Release'
@@ -173,9 +173,9 @@ Peacock India isn't just a README. It is a comprehensive engineering operating s
         solution: 'I built a powerful, drop-in Data Table component. It handles all the complex logic (URL state, sorting, export) automatically. Developers just plug it in and save weeks of work.',
         impact: [
             'Reduced implementation time from 2 weeks to 10 minutes',
+            'Advanced Hierarchical Data Support (3 Modes)',
             'Standardized UX across all dashboards',
-            'Zero-maintenance export and filtering logic',
-            'Used in 5+ production apps'
+            'Zero-maintenance export and filtering logic'
         ],
         resourceLinks: [
             { label: 'Live Demo', url: 'https://tnks-data-table.vercel.app/' },
@@ -196,6 +196,10 @@ I built a "write once, use everywhere" data table component. It abstracts away t
 
 ### Key Features
 *   **One-Line Installation**: Add it to any project via Shadcn CLI.
+*   **Advanced Subrows (Hierarchical Data)**: Native support for nested data with 3 rendering modes:
+    *   **Same-Columns**: Perfect for Orders → Items (shared structure).
+    *   **Custom-Columns**: Ideal for Logistics → Stops (different attributes).
+    *   **Custom-Component**: Full freedom for Tickets → Comments (custom UI).
 *   **Server-Side Intelligence**: Automatically handles URL state sync for deep-linking.
 *   **Enterprise Ready**: Built-in support for Excel Export, Bulk Actions, and Column Visibility.
 
