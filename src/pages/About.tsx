@@ -47,7 +47,10 @@ export const About = () => {
                             <h2 className="text-sm font-sans font-medium text-text-primary uppercase tracking-wider">The Turning Point</h2>
                             <div className="prose prose-neutral max-w-none text-text-secondary">
                                 <p className="mb-4">
-                                    After school, I hit a wall. I missed college admission deadlines and spent a year at home. It was a dark time. Neighbors judged, and an astrologer even told my parents I wouldn't succeed in life without a standard degree.
+                                    After school, I missed the admission deadline for a standard college due to a holiday mix-up. If I had gone that day, I would have likely studied agriculture and become a farmer. That missed date changed my life.
+                                </p>
+                                <p className="mb-4">
+                                    I spent a year at home. It was a dark time. Neighbors judged, and an astrologer even told my parents I wouldn't succeed in life without a standard degree.
                                 </p>
                                 <p>
                                     That prediction sparked a fire. I refused to accept it. I joined a bootcamp (Techieey) and learned how to <em>learn</em>. I realized that in tech, curiosity is worth more than a certificate.
