@@ -1,8 +1,8 @@
 import React from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { Sparkles, ArrowUpRight } from 'lucide-react';
-import InIcon from '../assets/icons/In';
-import DbIcon from '../assets/icons/Db';
+import LinkedInIcon from '../assets/icons/LinkedIn';
+import GDriveIcon from '../assets/icons/GDrive';
 
 // ** import config
 import { LINKS } from '../config/links';
@@ -225,7 +225,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                                     style={{ width: 44, height: 44 }}
                                     aria-hidden="true"
                                 >
-                                    {label === 'LinkedIn' ? <InIcon width="100%" height="100%" /> : <DbIcon width="100%" height="100%" />}
+                                    {label === 'LinkedIn' ? <LinkedInIcon width="100%" height="100%" /> : <GDriveIcon width="100%" height="100%" />}
                                 </motion.div>
                             </div>
 
