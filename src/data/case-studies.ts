@@ -6,7 +6,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         id: '1',
         title: 'Tiger SQL - PostgreSQL Schema Visualizer & Designer',
         domain: 'Database Tool / AI / Open Source',
-        supporting: 'An AI-powered online tool to visualize and design Supabase database schemas with visual designer and MCP integration.',
+        supporting: 'An AI-powered online tool to visualize and design PostgreSQL schemas with visual designer and MCP integration.',
         link: '/case/tiger-sql',
         client: 'Open Source',
         role: 'Creator & Lead Developer',
@@ -17,9 +17,9 @@ export const CASE_STUDIES: CaseStudy[] = [
             caption: 'Tiger SQL Demo',
             meta: 'Video'
         },
-        description: 'Architect, validate, and ship PostgreSQL schemas instantly. Context-aware AI meets node-based visual design.',
+        description: 'Architect, validate, and ship PostgreSQL schemas with confidence. Context-aware AI meets node-based visual design.',
         problem: 'Writing complex schemas in raw SQL is a cognitive bottleneck. It creates invisible technical debt and slows down feature delivery.',
-        solution: 'Tiger SQL replaces mental overhead with visual clarity. It unites a drag-and-drop designer with AI assistance to ship production schemas 10x faster.',
+        solution: 'Tiger SQL replaces mental overhead with visual clarity. It unites a drag-and-drop designer with AI assistance to ship production schemas efficiently.',
         impact: [
             'Visual Schema Designer for intuitive modeling',
             'AI-Powered Assistant enhanced with MCP',
