@@ -2,6 +2,8 @@ import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-route
 import { Home } from './pages/Home';
 import { CaseStudyDetail } from './pages/CaseStudyDetail';
 import { useEffect } from 'react';
+import { ThemeProvider } from './context/ThemeContext';
+import { ThemeToggle } from './components/ThemeToggle';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -15,13 +17,16 @@ function ScrollToTop() {
 
 function App() {
   return (
-    <Router>
-      <ScrollToTop />
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/case-study/:id" element={<CaseStudyDetail />} />
-      </Routes>
-    </Router>
+    <ThemeProvider>
+      <Router>
+        <ScrollToTop />
+        <ThemeToggle />
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/case-study/:id" element={<CaseStudyDetail />} />
+        </Routes>
+      </Router>
+    </ThemeProvider>
   )
 }
 export default App

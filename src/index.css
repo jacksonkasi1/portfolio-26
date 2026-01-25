@@ -49,7 +49,7 @@
     /* Text */
     --text-primary: #000000;
     --text-secondary: #4d4d4d;
-    --text-tertiary: #999999;
+    --text-tertiary: #737373;
 
     /* Border */
     --border-subtle: #e5e5e5;
@@ -64,12 +64,31 @@
     /* 12px */
 }
 
+[data-theme='dark'] {
+    /* Canvas */
+    --canvas-default: #0a0a0a;
+    --canvas-subtle: #1a1a1a;
+
+    /* Text */
+    --text-primary: #ffffff;
+    --text-secondary: #d4d4d4;
+    --text-tertiary: #999999;
+
+    /* Border */
+    --border-subtle: #262626;
+
+    /* Action */
+    --action-interactive: #ffffff;
+}
+
 @layer base {
 
     html,
     body {
         font-family: var(--font-sans);
-        color: var(--text-secondary);
+        color: var(--text-primary);
+        background-color: var(--canvas-default);
+        min-height: 100vh;
         -webkit-font-smoothing: antialiased;
         -moz-osx-font-smoothing: grayscale;
     }
@@ -96,5 +115,13 @@
     button:hover {
         background-color: #000000;
         color: #ffffff;
+    }
+
+    [data-theme='dark'] h1 {
+        font-weight: 450;
+    }
+
+    [data-theme='dark'] body {
+        font-weight: 450;
     }
 }

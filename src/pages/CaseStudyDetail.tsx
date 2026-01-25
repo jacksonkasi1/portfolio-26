@@ -37,7 +37,7 @@ export const CaseStudyDetail: React.FC = () => {
 
     return (
         <motion.div
-            className="min-h-screen bg-white"
+            className="min-h-screen"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -45,7 +45,7 @@ export const CaseStudyDetail: React.FC = () => {
         >
             {/* PROGRESS BAR */}
             <motion.div
-                className="fixed top-0 left-0 right-0 h-1 bg-black z-50 origin-left"
+                className="fixed top-0 left-0 right-0 h-1 bg-text-primary z-50 origin-left"
                 style={{ scaleX: scrollYProgress }}
             />
 
@@ -53,7 +53,7 @@ export const CaseStudyDetail: React.FC = () => {
             <header className="fixed top-0 left-0 right-0 p-5 pt-8 z-40 pointer-events-none max-w-[740px] mx-auto flex justify-between items-start">
                 <Link to="/" className="pointer-events-auto group">
                     <div className="flex flex-col">
-                        <span className="font-serif text-lg font-medium tracking-tight text-text-primary group-hover:opacity-60 transition-opacity">Elena Ross.</span>
+                        <span className="font-serif text-lg font-medium tracking-tight text-text-primary group-hover:opacity-60 transition-opacity">Jackson Kasi.</span>
                     </div>
                 </Link>
 
@@ -126,7 +126,7 @@ export const CaseStudyDetail: React.FC = () => {
             {/* MEDIA INJECTION (HERO MEDIA) */}
             {study.heroMedia && (
                 <section className="w-full max-w-[900px] mx-auto px-5 mb-16 md:mb-24">
-                    <div className="relative aspect-video w-full rounded-sm overflow-hidden bg-stone-100 shadow-sm border border-border-subtle">
+                    <div className="relative aspect-video w-full rounded-sm overflow-hidden bg-canvas-subtle shadow-sm border border-border-subtle">
                         {study.heroMedia.type === 'video' ? (
                             <MediaThemeSutro style={{ width: "100%", height: "100%" }}>
                                 <YoutubeVideo
@@ -187,7 +187,7 @@ export const CaseStudyDetail: React.FC = () => {
                         prose-blockquote:font-serif prose-blockquote:text-[22px] prose-blockquote:text-text-primary prose-blockquote:not-italic prose-blockquote:leading-snug
 
                         /* Links */
-                        prose-a:text-text-primary prose-a:underline prose-a:decoration-black/20 prose-a:underline-offset-4 hover:prose-a:decoration-black hover:prose-a:text-black hover:prose-a:transition-all
+                        prose-a:text-text-primary prose-a:underline prose-a:decoration-border-subtle prose-a:underline-offset-4 hover:prose-a:decoration-text-primary hover:prose-a:text-text-primary hover:prose-a:transition-all
 
                         /* Strong */
                         prose-strong:font-medium prose-strong:text-text-primary
