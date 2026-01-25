@@ -106,6 +106,54 @@ Built in collaboration with [Aswin Jayaraj](https://www.linkedin.com/in/aswin-ja
     },
     {
         id: '3',
+        title: 'Peacock India - Engineering Excellence Standards',
+        domain: 'Developer Experience / Engineering Standards',
+        supporting: 'Scaling engineering quality. A comprehensive knowledge base to standardize coding practices and reduce technical debt across teams.',
+        link: '/case/peacock-india',
+        client: 'Internal Initiative',
+        role: 'Lead Author & Architect',
+        timeline: '2024',
+        heroMedia: {
+            type: 'image',
+            src: '/src/assets/images/peacock-india.jpg',
+            alt: 'Peacock India Documentation',
+            caption: 'Engineering Standards Platform',
+            meta: 'Documentation'
+        },
+        description: 'Scaling engineering quality. A comprehensive knowledge base to standardize coding practices and reduce technical debt across teams.',
+        problem: 'When every developer writes code differently, it slows everything down. Onboarding takes months, and code reviews become endless debates.',
+        solution: 'I built a centralized rulebook for code and security. Now, everyone follows the same standard, cutting onboarding time and shipping faster.',
+        impact: [
+            'Reduced onboarding time by 40%',
+            'Eliminated subjective code reviews',
+            'Standardized quality across 12+ products',
+            'Adopted by 140+ developers'
+        ],
+        resourceLinks: [
+            { label: 'Live Docs', url: 'https://peacockindia.mintlify.app/introduction' },
+            { label: 'GitHub', url: 'https://github.com/jacksonkasi1/docs' }
+        ],
+        markdownContent: `
+## The Challenge: The Cost of Inconsistency
+
+As engineering teams grow, quality often drops. Junior developers reinvent the wheel, and senior developers waste hours debating code style in Pull Requests. This "invisible debt" slows down every single release.
+
+## The Solution: A Single Source of Truth
+
+Peacock India isn't just a README. It is a comprehensive engineering operating system.
+
+### Key Pillars
+*   **Codified Standards**: Explicit rules for Naming, Project Structure, and Error Handling. No more guessing.
+*   **Security by Design**: Standardized patterns for Auth, API security, and Data protection.
+*   **Onboarding Accelerator**: A structured path that takes a new hire from "Day 1" to "First Merge" in record time.
+
+### Tech Stack
+*   **Mintlify**: for beautiful, search-optimized documentation.
+*   **Markdown/MDX**: for maintainable content.
+`
+    },
+    {
+        id: '4',
         title: 'Tiger SQL - PostgreSQL Schema Visualizer & Designer',
         domain: 'Database Tool / AI / Open Source',
         supporting: 'An AI-powered online tool to visualize and design PostgreSQL schemas with visual designer and MCP integration.',
@@ -155,7 +203,7 @@ Built with React, React Flow for the visual interface, AI SDK, and integrated wi
 `
     },
     {
-        id: '4',
+        id: '5',
         title: 'Redesigning the reconciliation workflow for high-volume traders',
         domain: 'Fintech / Enterprise',
         supporting: 'Automating manual matching processes to reduce errors and settlement time by 40%.',
@@ -195,7 +243,7 @@ We designed a system that flips the workflow. Instead of verifying what's right 
 `
     },
     {
-        id: '5',
+        id: '6',
         title: 'Unified patient data view for emergency response teams',
         domain: 'Healthcare / B2B',
         supporting: 'Aggregating fragmented medical records into a scannable, real-time interface for critical care contexts.',
@@ -217,7 +265,7 @@ We designed a system that flips the workflow. Instead of verifying what's right 
         ]
     },
     {
-        id: '6',
+        id: '7',
         title: 'CLI-first cloud infrastructure provisioning for DevOps',
         domain: 'DevTools / CLI',
         client: 'OpenSource Foundation',
