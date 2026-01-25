@@ -169,8 +169,8 @@ Peacock India isn't just a README. It is a comprehensive engineering operating s
             meta: 'v1.0 Release'
         },
         description: 'Stop building data tables from scratch. An enterprise-grade component that handles sorting, filtering, and export out of the box.',
-        problem: 'Building a good data table takes weeks. You need sorting, filtering, server-side pagination, and export. Doing this from scratch for every project is a massive waste of time.',
-        solution: 'I built a powerful, drop-in Data Table component. It handles all the complex logic (URL state, sorting, export) automatically. Developers just plug it in and save weeks of work.',
+        problem: 'Building tables from scratch burns engineering time. Developers waste weeks reinventing sorting and export logic for every new project.',
+        solution: 'I created a universal Data Table that drops straight in. It solves the complexity instantly, turning a 2-week task into a 10-minute install.',
         impact: [
             'Reduced implementation time from 2 weeks to 10 minutes',
             'Advanced Hierarchical Data Support (3 Modes)',
