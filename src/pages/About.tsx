@@ -18,7 +18,7 @@ export const About = () => {
                 >
                     {/* HEADER */}
                     <div className="flex flex-col gap-4">
-                        <h1 className="text-3xl font-serif text-text-primary tracking-tight">
+                        <h1 className="text-display-heading font-serif text-text-primary tracking-tight">
                             Built, not born.
                         </h1>
                         <p className="text-lg text-text-secondary leading-relaxed max-w-prose">

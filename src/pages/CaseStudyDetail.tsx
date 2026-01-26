@@ -75,7 +75,7 @@ export const CaseStudyDetail: React.FC = () => {
                         <span className="block font-sans text-[13px] text-text-tertiary uppercase tracking-wider mb-6 font-medium">
                             {study.domain}
                         </span>
-                        <h1 className="font-serif text-[32px] text-text-primary leading-tight tracking-tight mb-8">
+                        <h1 className="text-display-heading font-serif text-text-primary mb-8">
                             {study.title}
                         </h1>
 
