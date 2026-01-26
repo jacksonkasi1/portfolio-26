@@ -111,6 +111,56 @@ Instead of rewriting every API endpoint to handle the migration, I intercepted t
 `
     },
     {
+        id: '5',
+        title: 'Tiger SQL - PostgreSQL Schema Visualizer & Designer',
+        domain: 'Database Tool / AI / Open Source',
+        supporting: 'An AI-powered online tool to visualize and design PostgreSQL schemas with visual designer and MCP integration.',
+        link: '/case/tiger-sql',
+        client: 'Open Source',
+        role: 'Creator & Lead Developer',
+        timeline: '2025–Present',
+        heroMedia: {
+            type: 'video',
+            src: 'o2BqJwsG4T8',
+            caption: 'Tiger SQL Demo',
+            meta: 'Video'
+        },
+        description: 'Architect, validate, and ship PostgreSQL schemas with confidence. Context-aware AI meets node-based visual design.',
+        problem: 'Writing complex schemas in raw SQL is a cognitive bottleneck. It creates invisible technical debt and slows down feature delivery.',
+        solution: 'Tiger SQL replaces mental overhead with visual clarity. It unites a drag-and-drop designer with AI assistance to ship production schemas efficiently.',
+        impact: [
+            'Visual Schema Designer for intuitive modeling',
+            'AI-Powered Assistant enhanced with MCP',
+            'Seamless PostgreSQL Integration',
+            'Open Source with active community contributions'
+        ],
+        resourceLinks: [
+            { label: 'Live App', url: 'https://tiger-sql.vercel.app/' },
+            { label: 'GitHub Repo', url: 'https://github.com/jacksonkasi1/tiger-sql' },
+            { label: 'Demo Video', url: 'https://www.youtube.com/watch?v=o2BqJwsG4T8' }
+        ],
+        markdownContent: `
+## The Challenge: Visualizing Complexity
+
+Database schemas can quickly become complex webs of tables and relationships. Managing this in raw SQL or basic table views is cognitively demanding. I wanted to create a tool that makes schema design visual, intuitive, and intelligent.
+
+## The Solution: Tiger SQL
+
+Tiger SQL combines a powerful visual node-based editor with an AI assistant that understands the context of your database.
+
+### Key Features
+*   **Visual Schema Designer**: Drag-and-drop interface to design your tables and relationships.
+*   **AI-Powered Assistant**: Chat with your database to generate migration scripts, explain schema structures, and suggest optimizations.
+*   **PostgreSQL Connection**: Connect to any PostgreSQL database (including Supabase) via connection string to instantly capture and visualize production schemas.
+*   **Secure & Private**: Local-first architecture ensuring your database credentials stay secure.
+*   **Built-in pg-aiguide**: Pre-integrated with **Timescale's** AI knowledge base for instant PostgreSQL best practices and documentation.
+
+### Tech Stack
+
+Built with React, React Flow for the visual interface, AI SDK, and integrated with modern AI APIs. Open source and community-driven.
+`
+    },
+    {
         id: '3',
         title: 'TNKS Data Table - Enterprise React Component',
         domain: 'UI Component / Open Source',
@@ -215,56 +265,7 @@ Peacock India isn't just a README. It is a comprehensive engineering operating s
 *   **Markdown/MDX**: for maintainable content.
 `
     },
-    {
-        id: '5',
-        title: 'Tiger SQL - PostgreSQL Schema Visualizer & Designer',
-        domain: 'Database Tool / AI / Open Source',
-        supporting: 'An AI-powered online tool to visualize and design PostgreSQL schemas with visual designer and MCP integration.',
-        link: '/case/tiger-sql',
-        client: 'Open Source',
-        role: 'Creator & Lead Developer',
-        timeline: '2025–Present',
-        heroMedia: {
-            type: 'video',
-            src: 'o2BqJwsG4T8',
-            caption: 'Tiger SQL Demo',
-            meta: 'Video'
-        },
-        description: 'Architect, validate, and ship PostgreSQL schemas with confidence. Context-aware AI meets node-based visual design.',
-        problem: 'Writing complex schemas in raw SQL is a cognitive bottleneck. It creates invisible technical debt and slows down feature delivery.',
-        solution: 'Tiger SQL replaces mental overhead with visual clarity. It unites a drag-and-drop designer with AI assistance to ship production schemas efficiently.',
-        impact: [
-            'Visual Schema Designer for intuitive modeling',
-            'AI-Powered Assistant enhanced with MCP',
-            'Seamless PostgreSQL Integration',
-            'Open Source with active community contributions'
-        ],
-        resourceLinks: [
-            { label: 'Live App', url: 'https://tiger-sql.vercel.app/' },
-            { label: 'GitHub Repo', url: 'https://github.com/jacksonkasi1/tiger-sql' },
-            { label: 'Demo Video', url: 'https://www.youtube.com/watch?v=o2BqJwsG4T8' }
-        ],
-        markdownContent: `
-## The Challenge: Visualizing Complexity
 
-Database schemas can quickly become complex webs of tables and relationships. Managing this in raw SQL or basic table views is cognitively demanding. I wanted to create a tool that makes schema design visual, intuitive, and intelligent.
-
-## The Solution: Tiger SQL
-
-Tiger SQL combines a powerful visual node-based editor with an AI assistant that understands the context of your database.
-
-### Key Features
-*   **Visual Schema Designer**: Drag-and-drop interface to design your tables and relationships.
-*   **AI-Powered Assistant**: Chat with your database to generate migration scripts, explain schema structures, and suggest optimizations.
-*   **PostgreSQL Connection**: Connect to any PostgreSQL database (including Supabase) via connection string to instantly capture and visualize production schemas.
-*   **Secure & Private**: Local-first architecture ensuring your database credentials stay secure.
-*   **Built-in pg-aiguide**: Pre-integrated with **Timescale's** AI knowledge base for instant PostgreSQL best practices and documentation.
-
-### Tech Stack
-
-Built with React, React Flow for the visual interface, AI SDK, and integrated with modern AI APIs. Open source and community-driven.
-`
-    },
     {
         id: '6',
         title: 'Content Magic - AI Content Generator for Figma',
