@@ -42,7 +42,7 @@ export const CASE_STUDIES: CaseStudy[] = [
 
 Scaling a real-time GPS system is expensive. Traditional cloud providers charge heavily for high-frequency writes (300+ trucks x 1 ping/sec). We were facing a bill of **$6,000/month** just to keep the lights on.
 
-> "We need enterprise-grade tracking, but we can't pay enterprise-grade prices."
+> We need enterprise-grade tracking, but we can't pay enterprise-grade prices.
 
 ## The Solution: Edge Computing Architecture
 
@@ -196,7 +196,7 @@ Built with React, React Flow for the visual interface, AI SDK, and integrated wi
 
 Data tables are the backbone of admin panels, but they are surprisingly hard to build right. Developers waste weeks implementing the same features (sorting, filtering, pagination) for every new project. It's repetitive, boring, and error-prone.
 
-> "We need a table. Simple, right?" — Famous last words before 2 weeks of development.
+> We need a table. Simple, right? — Famous last words before 2 weeks of development.
 
 ## The Solution: TNKS Data Table
 
@@ -301,7 +301,7 @@ Peacock India isn't just a README. It is a comprehensive engineering operating s
 
 Every designer knows the pain of "Lorem Ipsum." It looks fine in a mockup but breaks the illusion of reality. Manually writing realistic copy or hunting for Unsplash images for 50 cards is a massive time sink.
 
-> "I don't need generic placeholders. I need content that fits the context."
+> I don't need generic placeholders. I need content that fits the context.
 
 ## The Solution: Content Magic
 
