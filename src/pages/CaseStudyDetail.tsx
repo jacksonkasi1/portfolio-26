@@ -72,7 +72,7 @@ export const CaseStudyDetail: React.FC = () => {
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: 0.2, duration: 0.6, ease: [0.25, 0.1, 0.25, 1.0] }}
                     >
-                        <span className="block font-sans text-[13px] text-text-tertiary uppercase tracking-wider mb-6 font-medium">
+                        <span className="block text-section-label text-text-tertiary mb-6">
                             {study.domain}
                         </span>
                         <h1 className="text-display-heading font-serif text-text-primary mb-8">
@@ -82,12 +82,12 @@ export const CaseStudyDetail: React.FC = () => {
                         {/* Metadata Grid (Role & Timeline) */}
                         <div className="grid grid-cols-2 gap-x-12 mb-12 border-b border-border-subtle pb-8">
                             <div>
-                                <span className="block font-sans text-[13px] text-text-primary uppercase tracking-wider mb-2 font-medium">Role</span>
+                                <span className="block text-section-label text-text-primary mb-2">Role</span>
                                 <span className="block font-sans text-[16px] text-text-secondary">{study.role}</span>
                             </div>
                             {study.timeline && (
                                 <div>
-                                    <span className="block font-sans text-[13px] text-text-primary uppercase tracking-wider mb-2 font-medium">Timeline</span>
+                                    <span className="block text-section-label text-text-primary mb-2">Timeline</span>
                                     <span className="block font-sans text-[16px] text-text-secondary">{study.timeline}</span>
                                 </div>
                             )}
@@ -96,13 +96,13 @@ export const CaseStudyDetail: React.FC = () => {
 
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-8 pt-8">
                         <div className="flex flex-col gap-4">
-                            <h3 className="font-sans text-[13px] uppercase tracking-wider text-text-primary font-medium">Challenge</h3>
+                            <h3 className="text-section-label text-text-primary">Challenge</h3>
                             <p className="font-sans text-[16px] text-text-secondary leading-relaxed">
                                 {study.problem}
                             </p>
                         </div>
                         <div className="flex flex-col gap-4">
-                            <h3 className="font-sans text-[13px] uppercase tracking-wider text-text-primary font-medium">Solution</h3>
+                            <h3 className="text-section-label text-text-primary">Solution</h3>
                             <p className="font-sans text-[16px] text-text-secondary leading-relaxed">
                                 {study.solution}
                             </p>
@@ -110,7 +110,7 @@ export const CaseStudyDetail: React.FC = () => {
                     </div>
 
                     <div className="mt-8 pt-8 border-t border-border-subtle">
-                        <h3 className="font-sans text-[13px] uppercase tracking-wider text-text-primary font-medium mb-4">Impact</h3>
+                        <h3 className="text-section-label text-text-primary mb-4">Impact</h3>
                         <ul className="grid grid-cols-1 md:grid-cols-3 gap-4">
                             {study.impact?.map((item, i) => (
                                 <li key={i} className="font-sans text-[16px] text-text-secondary leading-relaxed">

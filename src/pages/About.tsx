@@ -33,7 +33,7 @@ export const About = () => {
 
                         {/* CHAPTER 1: THE SPARK */}
                         <section className="flex flex-col gap-4">
-                            <h2 className="text-sm font-sans font-medium text-text-primary uppercase tracking-wider">The Spark</h2>
+                            <h2 className="text-section-label text-text-primary">The Spark</h2>
                             <div className="prose prose-neutral max-w-none text-text-secondary">
                                 <p className="mb-4">
                                     My path wasn't linear. I studied in a Tamil-medium government school. Academically, I was an "average" student who hated rote memorization. But everything changed in 12th grade when I received a free laptop from the government.
@@ -46,7 +46,7 @@ export const About = () => {
 
                         {/* CHAPTER 2: THE DEFYING MOMENT */}
                         <section className="flex flex-col gap-4">
-                            <h2 className="text-sm font-sans font-medium text-text-primary uppercase tracking-wider">The Turning Point</h2>
+                            <h2 className="text-section-label text-text-primary">The Turning Point</h2>
                             <div className="prose prose-neutral max-w-none text-text-secondary">
                                 <p className="mb-4">
                                     After school, I missed the admission deadline for a standard college due to a holiday mix-up. If I had gone that day, I would have likely studied agriculture and become a farmer. That missed date changed my life.
@@ -62,7 +62,7 @@ export const About = () => {
 
                         {/* CHAPTER 3: THE CRUCIBLE */}
                         <section className="flex flex-col gap-4">
-                            <h2 className="text-sm font-sans font-medium text-text-primary uppercase tracking-wider">Trial by Fire</h2>
+                            <h2 className="text-section-label text-text-primary">Trial by Fire</h2>
                             <div className="prose prose-neutral max-w-none text-text-secondary">
                                 <p className="mb-4">
                                     My first job was a shock. I was the sole developer assigned to build a massive Transportation System. It was complex, overwhelming, and I had no senior guidance. I nearly quit twice.
@@ -75,7 +75,7 @@ export const About = () => {
 
                         {/* CHAPTER 4: LEADERSHIP */}
                         <section className="flex flex-col gap-4">
-                            <h2 className="text-sm font-sans font-medium text-text-primary uppercase tracking-wider">Leading at Scale</h2>
+                            <h2 className="text-section-label text-text-primary">Leading at Scale</h2>
                             <div className="prose prose-neutral max-w-none text-text-secondary">
                                 <p className="mb-4">
                                     Four years later, I'm a Lead Architect at <strong>Peacock India</strong>. I don't just write code anymore; I lead teams. I manage performance and user experience across diverse domains—HealthTech, Logistics, EdTech, and more.
@@ -88,7 +88,7 @@ export const About = () => {
 
                         {/* CHAPTER 5: FULL CIRCLE */}
                         <section className="flex flex-col gap-4">
-                            <h2 className="text-sm font-sans font-medium text-text-primary uppercase tracking-wider">Full Circle</h2>
+                            <h2 className="text-section-label text-text-primary">Full Circle</h2>
                             <div className="prose prose-neutral max-w-none text-text-secondary">
                                 <p>
                                     The same parents who were once worried are now proud. It's not just about the job or the title. It's about autonomy. I went from a confused student in a village to a leader defining my own future. I'm not just surviving; I'm ruling my life.

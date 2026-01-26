@@ -74,7 +74,7 @@ export const CaseStudyList: React.FC<CaseStudyListProps> = ({ cases }) => {
                             className="flex flex-col gap-2"
                         >
                             {/* 1. DOMAIN / CONTEXT */}
-                            <span className="text-xs font-sans text-text-tertiary uppercase tracking-wider font-medium">
+                            <span className="text-section-label text-text-tertiary">
                                 {study.domain}
                             </span>
 
