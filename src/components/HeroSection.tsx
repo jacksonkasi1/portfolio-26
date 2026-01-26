@@ -171,7 +171,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
 
                 {/* Identity Block */}
                 <m.div variants={itemVariants} className="flex flex-col">
-                    <h1 className="text-2xl text-text-primary font-normal antialiased">
+                    <h1 className="text-[28px] text-text-primary font-normal antialiased">
                         {identityName}{' '}
                         <span className="text-text-secondary inline font-normal">
                             {identityValueProp}
