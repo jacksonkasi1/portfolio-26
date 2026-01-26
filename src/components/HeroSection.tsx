@@ -155,7 +155,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
 
     return (
         <m.section
-            className="max-w-[740px] mx-auto px-5 pt-32 pb-8 bg-canvas-default text-text-primary"
+            className="pt-32 pb-8 bg-canvas-default text-text-primary"
             initial="hidden"
             animate="visible"
             variants={containerVariants}

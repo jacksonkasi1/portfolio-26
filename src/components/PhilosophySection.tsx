@@ -32,7 +32,7 @@ export const PhilosophySection: React.FC = () => {
 
     return (
         <m.section
-            className="max-w-[740px] mx-auto px-5 py-8 bg-canvas-default text-text-primary"
+            className="py-8 bg-canvas-default text-text-primary"
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: "-10%" }}

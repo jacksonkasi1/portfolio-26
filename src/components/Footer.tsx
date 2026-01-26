@@ -35,7 +35,7 @@ export const Footer: React.FC = () => {
 
     return (
         <m.footer
-            className="max-w-[740px] mx-auto px-5 pb-20 pt-8 bg-canvas-default text-text-primary"
+            className="pb-20 pt-8 bg-canvas-default text-text-primary"
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: "-10%" }}

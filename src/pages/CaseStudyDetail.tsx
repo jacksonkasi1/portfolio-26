@@ -1,9 +1,9 @@
-
 import React from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { motion, useScroll } from 'framer-motion';
 import { CASE_STUDIES } from '../data/case-studies';
 import { X, ArrowUpRight } from '../components/icons/Icons';
+import { PageLayout } from '../components/PageLayout';
 
 // Video Player Imports
 import YoutubeVideo from 'youtube-video-element/react';
@@ -11,18 +11,11 @@ import MediaThemeSutro from 'player.style/sutro/react';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 
-// Custom Hook to manage body scroll removed
-// const useLockBodyScroll = () => { ... }
-
 export const CaseStudyDetail: React.FC = () => {
-    // useLockBodyScroll(); // Removed to allow scrolling
-
     const { id } = useParams<{ id: string }>();
     const navigate = useNavigate();
     const study = CASE_STUDIES.find(s => s.id === id);
     const { scrollYProgress } = useScroll();
-
-    // Parallax effect for the hero text - 'y' and 'useTransform' are removed as they were unused.
 
     if (!study) {
         return (
@@ -50,26 +43,30 @@ export const CaseStudyDetail: React.FC = () => {
             />
 
             {/* HEADER / NAV */}
-            <header className="fixed top-0 left-0 right-0 p-5 pt-8 z-40 pointer-events-none max-w-[740px] mx-auto flex justify-between items-start">
-                <Link to="/" className="pointer-events-auto group">
-                    <div className="flex flex-col">
-                        <span className="font-serif text-lg font-medium tracking-tight text-text-primary group-hover:opacity-60 transition-opacity">Jackson Kasi.</span>
-                    </div>
-                </Link>
+            <header className="fixed top-0 left-0 right-0 pt-8 z-40 pointer-events-none w-full">
+                <PageLayout className="pointer-events-auto">
+                    <div className="flex justify-between items-start py-5">
+                        <Link to="/" className="group">
+                            <div className="flex flex-col">
+                                <span className="font-serif text-lg font-medium tracking-tight text-text-primary group-hover:opacity-60 transition-opacity">Jackson Kasi.</span>
+                            </div>
+                        </Link>
 
-                <button
-                    onClick={() => navigate('/')}
-                    className="pointer-events-auto group flex items-center gap-2 text-text-primary bg-canvas-subtle hover:bg-text-primary hover:text-canvas-default transition-all duration-300 px-4 py-2 rounded-full"
-                    aria-label="Close Case Study"
-                >
-                    <span className="font-sans text-xs font-medium uppercase tracking-wider">Close</span>
-                    <X className="w-4 h-4 group-hover:rotate-90 transition-transform duration-300 ease-out" strokeWidth={1.5} />
-                </button>
+                        <button
+                            onClick={() => navigate('/')}
+                            className="group flex items-center gap-2 text-text-primary bg-canvas-subtle hover:bg-text-primary hover:text-canvas-default transition-all duration-300 px-4 py-2 rounded-full"
+                            aria-label="Close Case Study"
+                        >
+                            <span className="font-sans text-xs font-medium uppercase tracking-wider">Close</span>
+                            <X className="w-4 h-4 group-hover:rotate-90 transition-transform duration-300 ease-out" strokeWidth={1.5} />
+                        </button>
+                    </div>
+                </PageLayout>
             </header>
 
-            <main>
+            <PageLayout as="main">
                 {/* HERO SECTION */}
-                <section className="pt-32 pb-16 px-5 max-w-[740px] mx-auto">
+                <section className="pt-32 pb-16">
                     <motion.div
                         initial={{ opacity: 0, y: 12 }}
                         animate={{ opacity: 1, y: 0 }}
@@ -126,7 +123,7 @@ export const CaseStudyDetail: React.FC = () => {
 
                 {/* MEDIA INJECTION (HERO MEDIA) */}
                 {study.heroMedia && (
-                    <section className="w-full max-w-[900px] mx-auto px-5 mb-16 md:mb-24">
+                    <section className="col-[full] w-full max-w-[900px] mx-auto px-5 mb-16 md:mb-24">
                         <div className="relative aspect-video w-full rounded-sm overflow-hidden bg-canvas-subtle shadow-sm border border-border-subtle">
                             {study.heroMedia.type === 'video' ? (
                                 <MediaThemeSutro style={{ width: "100%", height: "100%" }}>
@@ -159,7 +156,7 @@ export const CaseStudyDetail: React.FC = () => {
                 )}
 
                 {/* DEEP DIVE CONTENT */}
-                <section className="max-w-[740px] mx-auto px-5 mb-24">
+                <section className="mb-24">
                     {/* Unified Intro Description with Drop Cap */}
                     {study.description && (
                         <p className="font-serif text-[22px] text-text-secondary leading-relaxed mb-10
@@ -215,7 +212,7 @@ export const CaseStudyDetail: React.FC = () => {
                 </section>
 
                 {/* CONCLUSION */}
-                <section className="text-left pb-32 pt-16 max-w-[740px] mx-auto px-5">
+                <section className="text-left pb-32 pt-16">
                     {/* Resource Links */}
                     {study.resourceLinks && study.resourceLinks.length > 0 && (
                         <div className="flex flex-wrap gap-x-8 gap-y-4 mb-24 justify-start">
@@ -270,8 +267,7 @@ export const CaseStudyDetail: React.FC = () => {
                         </motion.div>
                     </Link>
                 </section>
-            </main>
-
+            </PageLayout>
         </motion.div>
     );
 };

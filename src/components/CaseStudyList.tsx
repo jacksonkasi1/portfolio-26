@@ -48,7 +48,7 @@ export const CaseStudyList: React.FC<CaseStudyListProps> = ({ cases }) => {
     };
 
     return (
-        <section id="work" className="max-w-[740px] mx-auto px-5 py-8 bg-canvas-default">
+        <section id="work" className="py-8 bg-canvas-default text-text-primary">
             <m.h2
                 initial="hidden"
                 whileInView="visible"

@@ -37,6 +37,19 @@
     /* 48px */
 }
 
+@utility layout-grid {
+    display: grid;
+    grid-template-columns: [full-start] minmax(20px, 1fr) [main-start] minmax(0, 740px) [main-end] minmax(20px, 1fr) [full-end];
+}
+
+@utility col-main {
+    grid-column: main;
+}
+
+@utility col-full {
+    grid-column: full;
+}
+
 /* -- CSS Variables (The Source of Truth) -- */
 :root {
     /* Canvas */
@@ -44,7 +57,8 @@
     --canvas-subtle: #f7f7f7;
 
     /* Text */
-    --text-primary: #111111; /* Softened from absolute black */
+    --text-primary: #111111;
+    /* Softened from absolute black */
     --text-secondary: #555555;
     --text-tertiary: #767676;
 
@@ -67,7 +81,8 @@
     --canvas-subtle: #1a1a1a;
 
     /* Text */
-    --text-primary: #ededed; /* Softened from absolute white */
+    --text-primary: #ededed;
+    /* Softened from absolute white */
     --text-secondary: #a1a1a1;
     --text-tertiary: #666666;
 
@@ -93,10 +108,17 @@
         line-height: 1.5;
     }
 
-    h1, h2, h3, h4, h5, h6 {
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
         font-family: var(--font-serif);
-        font-weight: 400; /* Regular weight for serif headings */
-        letter-spacing: -0.02em; /* Tighter tracking for headings */
+        font-weight: 400;
+        /* Regular weight for serif headings */
+        letter-spacing: -0.02em;
+        /* Tighter tracking for headings */
         color: var(--text-primary);
     }
 
@@ -111,7 +133,8 @@
     p {
         font-family: var(--font-sans);
         color: var(--text-secondary);
-        line-height: 1.65; /* Relaxed reading experience */
+        line-height: 1.65;
+        /* Relaxed reading experience */
         margin-bottom: 1em;
     }
 

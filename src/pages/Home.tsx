@@ -5,11 +5,13 @@ import { Footer } from '../components/Footer';
 import { CASE_STUDIES } from '../data/case-studies';
 import { NavBar } from '../components/NavBar';
 
+import { PageLayout } from '../components/PageLayout';
+
 export function Home() {
     return (
         <div className="min-h-screen">
             <NavBar />
-            <main>
+            <PageLayout as="main">
                 <HeroSection
                     anchorVisible={true}
                     identityName="Jackson Kasi."
@@ -20,8 +22,10 @@ export function Home() {
                 />
                 <CaseStudyList cases={CASE_STUDIES} />
                 <PhilosophySection />
-            </main>
-            <Footer />
+            </PageLayout>
+            <PageLayout as="div">
+                <Footer />
+            </PageLayout>
         </div>
     )
 }

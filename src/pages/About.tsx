@@ -2,12 +2,14 @@ import { motion } from 'framer-motion';
 import { NavBar } from '../components/NavBar';
 import { Footer } from '../components/Footer';
 
+import { PageLayout } from '../components/PageLayout';
+
 export const About = () => {
     return (
         <div className="min-h-screen bg-canvas-default text-text-primary">
             <NavBar />
 
-            <main className="max-w-[740px] mx-auto px-5 pt-32 pb-24">
+            <PageLayout as="main" className="pt-32 pb-24">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
@@ -96,9 +98,11 @@ export const About = () => {
 
                     </div>
                 </motion.div>
-            </main>
+            </PageLayout>
 
-            <Footer />
+            <PageLayout>
+                <Footer />
+            </PageLayout>
         </div>
     );
 };
