@@ -13,9 +13,9 @@ export function Home() {
                 <HeroSection
                     anchorVisible={true}
                     identityName="Jackson Kasi."
-                    identityValueProp="Simplifying data for decision makers."
-                    bioContext="Principal Product Designer based in Seattle. Currently leading the enterprise platform team at Nexus, simplifying complex workflows for technical users."
-                    bioPhilosophy="I believe clarity drives efficiency. Good design should be invisible, relying on established patterns and thoughtful hierarchy to help users focus on their data rather than the interface."
+                    identityValueProp="Architecting systems that scale."
+                    bioContext="Lead Architect at Peacock India. I help organizations transform technical complexity into competitive advantage—from shipping zero-downtime migrations to cutting cloud costs by 99%."
+                    bioPhilosophy="I don't just write code; I engineer outcomes. I build 'quiet' infrastructure—systems so robust, efficient, and automated that they become invisible profit centers."
                     utilityActions={['LinkedIn', 'Resume']}
                 />
                 <CaseStudyList cases={CASE_STUDIES} />
