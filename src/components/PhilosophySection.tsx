@@ -38,18 +38,18 @@ export const PhilosophySection: React.FC = () => {
             viewport={{ once: true, margin: "-10%" }}
             variants={containerVariants}
         >
-            <m.h2 variants={itemVariants} className="font-serif text-2xl text-text-primary mb-8 tracking-tight">
+            <m.h2 variants={itemVariants} className="text-2xl text-text-primary mb-8">
                 Philosophy
             </m.h2>
 
             <div className="flex flex-col gap-3 max-w-prose">
-                <m.p variants={itemVariants} className="text-base leading-relaxed text-text-secondary tracking-normal">
+                <m.p variants={itemVariants} className="text-base text-text-secondary">
                     I focus on building accessible, high-performance interfaces that respect user agency.
                 </m.p>
-                <m.p variants={itemVariants} className="text-base leading-relaxed text-text-secondary tracking-normal">
+                <m.p variants={itemVariants} className="text-base text-text-secondary">
                     I care about subtle interactions, semantic structure, and typographic rhythm.
                 </m.p>
-                <m.p variants={itemVariants} className="text-base leading-relaxed text-text-secondary tracking-normal">
+                <m.p variants={itemVariants} className="text-base text-text-secondary">
                     I prefer working in collaborative teams where design and engineering speak the same language.
                 </m.p>
             </div>

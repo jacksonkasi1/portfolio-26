@@ -54,7 +54,7 @@ export const CaseStudyList: React.FC<CaseStudyListProps> = ({ cases }) => {
                 whileInView="visible"
                 viewport={{ once: true, margin: "0px 0px -5% 0px" }}
                 variants={itemVariants}
-                className="font-serif text-2xl text-text-primary mb-8 tracking-tight"
+                className="text-2xl text-text-primary mb-8"
             >
                 Case Studies
             </m.h2>
@@ -79,13 +79,13 @@ export const CaseStudyList: React.FC<CaseStudyListProps> = ({ cases }) => {
                             </span>
 
                             {/* 2. TITLE */}
-                            <h3 className="font-serif text-xl text-text-primary leading-tight group-hover:text-action-interactive transition-colors duration-200 tracking-tight">
+                            <h3 className="text-xl text-text-primary group-hover:text-action-interactive transition-colors duration-200">
                                 {study.title}
                             </h3>
 
                             {/* 3. SUPPORTING SENTENCE */}
                             {study.supporting && (
-                                <p className="text-sm font-sans text-text-secondary max-w-prose leading-relaxed tracking-normal">
+                                <p className="text-sm text-text-secondary max-w-prose">
                                     {study.supporting}
                                 </p>
                             )}

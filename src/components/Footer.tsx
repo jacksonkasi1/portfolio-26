@@ -41,7 +41,7 @@ export const Footer: React.FC = () => {
             viewport={{ once: true, margin: "-10%" }}
             variants={containerVariants}
         >
-            <m.h2 variants={itemVariants} className="font-serif text-2xl text-text-primary mb-8 tracking-tight">
+            <m.h2 variants={itemVariants} className="text-2xl text-text-primary mb-8">
                 Connect
             </m.h2>
 
@@ -49,7 +49,7 @@ export const Footer: React.FC = () => {
                 <m.a
                     variants={itemVariants}
                     href={`mailto:${LINKS.EMAIL}`}
-                    className="text-sm font-sans text-text-tertiary hover:text-text-primary transition-colors duration-200 tracking-normal"
+                    className="text-sm font-sans text-text-tertiary hover:text-text-primary transition-colors duration-200"
                 >
                     {LINKS.EMAIL}
                 </m.a>
@@ -58,7 +58,7 @@ export const Footer: React.FC = () => {
                     href={LINKS.GITHUB}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-sm font-sans text-text-tertiary hover:text-text-primary transition-colors duration-200 tracking-normal"
+                    className="text-sm font-sans text-text-tertiary hover:text-text-primary transition-colors duration-200"
                 >
                     {LINKS.GITHUB.replace('https://', '')}
                 </m.a>
@@ -67,7 +67,7 @@ export const Footer: React.FC = () => {
                     href={LINKS.LINKEDIN}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-sm font-sans text-text-tertiary hover:text-text-primary transition-colors duration-200 tracking-normal"
+                    className="text-sm font-sans text-text-tertiary hover:text-text-primary transition-colors duration-200"
                 >
                     {LINKS.LINKEDIN.replace('https://', '')}
                 </m.a>

@@ -171,7 +171,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
 
                 {/* Identity Block */}
                 <m.div variants={itemVariants} className="flex flex-col">
-                    <h1 className="text-2xl text-text-primary leading-8 font-normal antialiased tracking-tight">
+                    <h1 className="text-2xl text-text-primary font-normal antialiased">
                         {identityName}{' '}
                         <span className="text-text-secondary inline font-normal">
                             {identityValueProp}
@@ -181,17 +181,17 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
 
                 {/* Bio Block */}
                 <m.div variants={itemVariants} className="flex flex-col gap-6">
-                    <p className="text-base leading-relaxed tracking-normal">
+                    <p className="text-base">
                         {bioContext}
                     </p>
-                    <p className="text-base leading-relaxed tracking-normal">
+                    <p className="text-base">
                         {bioPhilosophy}
                     </p>
                 </m.div>
             </article>
 
             {/* ACTION FLOW (Active) */}
-            <m.div variants={itemVariants} className="mt-6 py-4">
+            <m.div variants={itemVariants} className="mt-2 py-4">
                 <div className="flex flex-row gap-4 items-center">
                     {utilityActions.map((label) => (
                         <m.div
